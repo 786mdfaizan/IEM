@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="39.285mm" height="33.9046mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 5709.07 4927.17"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil0 {fill:url(#id0)}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="0.01" y1="2433.4" x2="5707.5" y2="2433.4">
+   <stop offset="0" style="stop-opacity:1; stop-color:#19A2FA"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#6265F0"/>
+  </linearGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_2311406108944">
+   <path class="fil0" d="M-0 4828.74c0,212.87 322.49,15.1 451.84,-40.33l1714.02 -734.5c76.77,-33.66 666.04,-289.69 688.68,-289.69 67.68,0 2663.45,1162.95 2756.11,1162.95 59.51,0 98.43,-38.92 98.43,-98.43 0,-66.83 -623.05,-1098.96 -696.13,-1223.31 -32.17,-54.71 -54.47,-93.76 -86.13,-147.65 -33,-56.12 -61.5,-104.31 -90.71,-155.37 -29.31,-51.23 -58.33,-99.07 -86.12,-147.65 -284.49,-497.24 -609.71,-1025.79 -882.7,-1516.58l-176.67 -303.19c-29.21,-51.05 -57.71,-99.24 -90.71,-155.37l-616.93 -1056.44c-88.91,-147.97 -151.47,-176.93 -252.2,-7.64 -30.49,51.23 -57.23,99.93 -90.77,155.31l-793.76 1359.44c-193.33,337.91 -444.61,743.35 -620.04,1065.61l-1060.87 1818.3c-33.66,55.59 -165.32,263.91 -165.32,314.53l0 0.01z"/>
+  </g>
+ </g>
+</svg>

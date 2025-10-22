@@ -1,0 +1,1667 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IEM ALML & CSBS</title>
+    <link rel="icon" type="image/png" href="./images/banner/imgi_1_logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Poppins", "sans-serif"],
+            },
+            colors: {
+              "iem-blue": "#007bff",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Custom styles for the logo text - to mimic the image's font and size */
+      .logo-text {
+        font-size: 25px; /* 30px */
+        line-height: 2.25rem; /* 36px */
+        font-weight: 700; /* Bold */
+      }
+      /* A custom blue color for the navigation bar */
+      .iem-blue {
+        background-color: #007bff; /* A standard vibrant blue */
+      }
+
+      /* This is the key to making the dropdown appear on hover */
+      .group:hover .group-hover\:block {
+        display: block;
+      }
+
+      /* Style the active parent link on hover to mimic the button-like appearance */
+      .group:hover > .faculty-link {
+        background-color: rgba(
+          255,
+          255,
+          255,
+          0.2
+        ); /* Light background on hover */
+      }
+    </style>
+  </head>
+  <body>
+    <header
+      class="flex items-center justify-between p-4 border-b border-gray-200"
+    >
+      <div class="flex items-center space-x-4">
+        <div class="flex flex-col items-center">
+          <div
+            class="w-[90px] h-20 flex items-center justify-center text-white font-bold text-xl"
+          >
+            <img src="./images/cseAIML/imgi_1_iemm-DZK0XzWk.png" alt="" />
+          </div>
+          <!-- <p class="text-xs text-gray-600 mt-1">Good Education, Good Jobs</p> -->
+        </div>
+
+        <h3 class="logo-text text-black uppercase">
+          DEPARTMENT OF <span class="tracking-tight">CSE(AIML)</span> & CSBS
+        </h3>
+      </div>
+
+      <div class="relative w-full max-w-xs ml-auto">
+        <input
+          type="text"
+          placeholder="Find your page by search..."
+          class="w-full py-2 pl-4 pr-12 text-sm border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+        />
+        <button
+          class="absolute inset-y-0 right-0 flex items-center justify-center w-10 text-white bg-blue-600 rounded-r-lg hover:bg-blue-700"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-5 w-5"
+            viewBox="0 0 20 20"
+            fill="currentColor"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z"
+              clip-rule="evenodd"
+              fill-rule="evenodd"
+            />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <nav class="iem-blue text-white shadow-lg">
+      <div class="flex justify-start items-center h-12 container mx-auto px-4">
+        <div class="flex space-x-8 text-base">
+          <div class="relative group">
+            <a
+              href="#"
+              class="faculty-link flex items-center px-4 py-2 -my-2 rounded-md transition duration-150"
+            >
+              Home
+              <svg
+                class="ml-1 h-4 w-4 fill-current group-hover:rotate-180 transition"
+                viewBox="0 0 20 20"
+              >
+                <path
+                   d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                  clip-rule="evenodd"
+                  fill-rule="evenodd"
+                ></path>
+              </svg>
+            </a>
+
+            <div
+              class="hidden group-hover:block absolute left-0 mt-3 w-64 bg-white shadow-xl rounded-md z-20 overflow-hidden"
+            >
+              <div class="py-2">
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  PO, PSO & PEO
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Advisory Board
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Notice Board
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <a
+              href="#"
+              class="faculty-link flex items-center px-4 py-2 -my-2 rounded-md transition duration-150"
+            >
+              Faculty Profile
+              <svg
+                class="ml-1 h-4 w-4 fill-current group-hover:rotate-180 transition"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                  clip-rule="evenodd"
+                  fill-rule="evenodd"
+                ></path>
+              </svg>
+            </a>
+
+            <div
+              class="hidden group-hover:block absolute left-0 mt-3 w-64 bg-white shadow-xl rounded-md z-20 overflow-hidden"
+            >
+              <div class="py-2">
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Faculty Research
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Faculty Published Books
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Faculty IPR
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <a
+              href="#"
+              class="faculty-link flex items-center px-4 py-2 -my-2 rounded-md transition duration-150"
+            >
+              Student's Corner
+              <svg
+                class="ml-1 h-4 w-4 fill-current group-hover:rotate-180 transition"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                  clip-rule="evenodd"
+                  fill-rule="evenodd"
+                ></path>
+              </svg>
+            </a>
+
+            <div
+              class="hidden group-hover:block absolute left-0 mt-3 w-64 bg-white shadow-xl rounded-md z-20 overflow-hidden"
+            >
+              <div class="py-2">
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Routine
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Student Achievements
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Student Testimonials
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Student Start-Up
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Online Couses
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Study abroad Programs
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Placements
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <a
+              href="#"
+              class="faculty-link flex items-center px-4 py-2 -my-2 rounded-md transition duration-150"
+            >
+              Course & Curriculum
+              <svg
+                class="ml-1 h-4 w-4 fill-current group-hover:rotate-180 transition"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                  clip-rule="evenodd"
+                  fill-rule="evenodd"
+                ></path>
+              </svg>
+            </a>
+
+            <div
+              class="hidden group-hover:block absolute left-0 mt-3 w-64 bg-white shadow-xl rounded-md z-20 overflow-hidden"
+            >
+              <div class="py-2">
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Syllabus
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Lesson Plans
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Laboratory Assignments
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Mini Projects
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Lab Manuals
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <a
+              href="#"
+              class="faculty-link flex items-center px-4 py-2 -my-2 rounded-md transition duration-150"
+            >
+              Research
+              <svg
+                class="ml-1 h-4 w-4 fill-current group-hover:rotate-180 transition"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                  clip-rule="evenodd"
+                  fill-rule="evenodd"
+                ></path>
+              </svg>
+            </a>
+
+            <div
+              class="hidden group-hover:block absolute left-0 mt-3 w-64 bg-white shadow-xl rounded-md z-20 overflow-hidden"
+            >
+              <div class="py-2">
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  IEM CEDS
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  IEM C2IOT
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  IEM ACIC
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  IEM HCI
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="hover:text-gray-200">Events</a>
+
+          <div class="relative group">
+            <a
+              href="#"
+              class="faculty-link flex items-center px-4 py-2 -my-2 rounded-md transition duration-150"
+            >
+              More
+              <svg
+                class="ml-1 h-4 w-4 fill-current group-hover:rotate-180 transition"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                  clip-rule="evenodd"
+                  fill-rule="evenodd"
+                ></path>
+              </svg>
+            </a>
+
+            <div
+              class="hidden group-hover:block absolute left-0 mt-3 w-64 bg-white shadow-xl rounded-md z-20 overflow-hidden"
+            >
+              <div class="py-2">
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Affiliation vs Accreditation
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Laboratory
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Picture Gallery
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Calender
+                </a>
+                <a
+                  href="#"
+                  class="block px-4 py-3 text-lg font-medium text-blue-800 hover:bg-gray-100 transition duration-150"
+                >
+                  Engineer's Pledge
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="hover:text-gray-200">Contact Us</a>
+        </div>
+      </div>
+    </nav>
+
+    <section
+      class="w-full mx-auto relative overflow-hidden"
+      style="height: 500px"
+    >
+      <div
+        id="slider-container"
+        class="w-full h-full flex transition-transform duration-1000 ease-in-out"
+      >
+        <img
+          src="./images/cseAIML/imgi_2_CSE(AIML)2024+BATCH+PHOTOGRAPH+(1).jpg"
+          alt="Banner Image 1"
+          class="min-w-full h-full object-cover"
+        />
+        <img
+          src="./images/cseAIML/imgi_3_CSBS+2024+BATCH+PHOTOGRAPH+(1).jpg"
+          alt="Banner Image 2"
+          class="min-w-full h-full object-cover"
+        />
+      </div>
+
+      <div
+        id="slider-dots"
+        class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2"
+      >
+        <button
+          class="dot w-3 h-3 bg-white rounded-full opacity-70 transition-opacity duration-300"
+          data-slide="0"
+        ></button>
+        <button
+          class="dot w-3 h-3 bg-white rounded-full opacity-40 transition-opacity duration-300"
+          data-slide="1"
+        ></button>
+      </div>
+    </section>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const sliderContainer = document.getElementById("slider-container");
+        const dotsContainer = document.getElementById("slider-dots");
+        const slides = sliderContainer.children; // Get all image elements
+        const totalSlides = slides.length;
+        let currentSlide = 0;
+        const intervalTime = 5000; // Change image every 5 seconds
+
+        // Function to update the slider position
+        function updateSlider() {
+          // Calculate the horizontal offset (in negative percentage)
+          const offset = -currentSlide * 100;
+          sliderContainer.style.transform = `translateX(${offset}%)`;
+
+          // Update the dots to show the active slide
+          Array.from(dotsContainer.children).forEach((dot, index) => {
+            if (index === currentSlide) {
+              dot.classList.add("opacity-70");
+              dot.classList.remove("opacity-40");
+            } else {
+              dot.classList.add("opacity-40");
+              dot.classList.remove("opacity-70");
+            }
+          });
+        }
+
+        // Function to move to the next slide
+        function nextSlide() {
+          currentSlide = (currentSlide + 1) % totalSlides;
+          updateSlider();
+        }
+
+        // Initialize slider and start the auto-advance interval
+        updateSlider(); // Set initial position
+        setInterval(nextSlide, intervalTime);
+
+        // Optional: Add click listener to dots for manual control
+        dotsContainer.addEventListener("click", (event) => {
+          if (event.target.classList.contains("dot")) {
+            const slideIndex = parseInt(event.target.dataset.slide);
+            if (slideIndex >= 0 && slideIndex < totalSlides) {
+              currentSlide = slideIndex;
+              updateSlider();
+            }
+          }
+        });
+      });
+    </script>
+
+    <!-- About Department -->
+    <section class="bg-gray-50 py-16 px-4 font-sans relative overflow-hidden">
+      <div class="container mx-auto max-w-7xl text-center">
+        <h2
+          class="text-5xl font-extrabold text-blue-700 mb-12 uppercase tracking-wide"
+        >
+          ABOUT THE DEPARTMENT
+        </h2>
+
+        <div class="relative z-10 p-4">
+          <div
+            class="absolute inset-0 bg-blue-100 rounded-2xl shadow-xl transform skew-y-1 -rotate-1 opacity-75"
+          ></div>
+
+          <div
+            class="relative bg-white p-8 md:p-12 rounded-2xl shadow-2xl border-2 border-blue-200"
+          >
+            <p class="text-lg text-gray-700 leading-relaxed font-medium">
+              <strong class="text-gray-900"
+                >The Department of Computer Science & Engineering – Artificial
+                Intelligence & Machine Learning , Computer Science & Business
+                Systems</strong
+              >
+              is one of the most recent and advanced engineering departments of
+              Institute of Engineering and Management Approved by AICTE it was
+              established in the year 2020 under Maulana Abul Kalam Azad
+              University of Technology. It focuses on paving the way towards the
+              world of Intelligent Computing. The sole objective of the
+              Department is to give students hands approach of the cutting edge
+              technologies in the domain of Machine learning, Deep Learning,
+              Data Analytics, Internet of Things and many more.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOD Message -->
+    <section class="bg-gray-50 py-16 px-4 font-sans">
+      <div class="container mx-auto max-w-7xl text-center">
+        <h2
+          class="text-5xl font-extrabold text-blue-700 mb-12 uppercase tracking-wide"
+        >
+          MESSAGE FROM HOD
+        </h2>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center"
+        >
+          <div
+            class="bg-white p-8 md:p-10 rounded-2xl shadow-xl border-2 border-blue-100 text-left"
+          >
+            <p class="text-lg text-gray-700 leading-relaxed">
+              Welcome to the department of computer science & Engineering
+              Artificial Intelligence Machine Learning and Computer Science
+              Business systems. In this this department we mainly focus on the
+              AI based skill development along with data science, business
+              intelligence, Machine Learning, Deep learning and IoT. In the
+              department of CSE( AIML), CSBS, we believe on the hands on
+              learning experience and project based learning.
+            </p>
+          </div>
+
+          <div class="flex justify-center md:justify-center">
+            <div
+              class="w-70 h-80 overflow-hidden rounded-2xl shadow-2xl border-4 border-white-300"
+            >
+              <img
+                src="./images/cseAIML/imgi_5_Amartya+Mukherjee.jpg"
+                alt="HOD Prof. (Dr.) Amartya Mukherjee"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-gray-50 py-16 px-4 font-sans">
+      <div class="container mx-auto">
+        <h2 class="text-4xl font-extrabold text-center text-gray-800 mb-12">
+          Meet Our Faculty
+        </h2>
+
+        <div class="relative">
+          <div
+            id="faculty-slider-track"
+            class="flex overflow-x-auto gap-8 p-4 md:overflow-x-visible md:grid md:grid-cols-3 lg:gap-12 scroll-smooth"
+            style="-webkit-overflow-scrolling: touch"
+          >
+            <div
+              class="flex-shrink-0 w-80 md:w-auto bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 text-center"
+            >
+              <div class="w-full h-65 mx-auto mb-4 overflow-hidden rounded-lg">
+                <img
+                  src="./images/cseAIML/imgi_5_Amartya+Mukherjee.jpg"
+                  alt="Prof. (Dr.) Amartya Mukherjee"
+                  class="w-full h-full object-cover object-top"
+                />
+              </div>
+
+              <h3 class="text-xl font-bold text-gray-900 mb-1">
+                Prof. (Dr.) Amartya Mukherjee
+              </h3>
+              <p class="text-sm font-semibold text-blue-600 mb-2">
+                Head in the Department of CSE(AIML), CSBS
+              </p>
+              <p class="text-xs text-gray-600 mb-4 line-clamp-3">
+                Prof. (Dr.) Amartya Mukherjee is Ph.D. from Maulana Abul Kalam
+                Azad University of Technology (Kalyani University).
+              </p>
+
+              <a
+                href="#"
+                class="inline-flex items-center justify-center px-6 py-2 text-sm font-medium text-white bg-blue-600 rounded-full hover:bg-blue-700 transition duration-300"
+              >
+                Learn More &rarr;
+              </a>
+            </div>
+
+            <div
+              class="flex-shrink-0 w-80 md:w-auto bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 text-center"
+            >
+              <div class="w-full h-65 mx-auto mb-4 overflow-hidden rounded-lg">
+                <img
+                  src="./images/cseAIML/imgi_6_ayansir.png"
+                  alt="Prof. (Dr.) Ayan Panja"
+                  class="w-full h-full object-cover object-top"
+                />
+              </div>
+
+              <h3 class="text-xl font-bold text-gray-900 mb-1">
+                Prof. (Dr.) Ayan Panja
+              </h3>
+              <p class="text-sm font-semibold text-blue-600 mb-2">
+                Assistant Head in the Department of CSE(AIML), CSBS
+              </p>
+              <p class="text-xs text-gray-600 mb-4 line-clamp-3">
+                Dr. Ayan Kumar Panja is Ph.D. from Jadavpur University. He is
+                currently the Assistant Head of the Department.
+              </p>
+
+              <a
+                href="#"
+                class="inline-flex items-center justify-center px-6 py-2 text-sm font-medium text-white bg-blue-600 rounded-full hover:bg-blue-700 transition duration-300"
+              >
+                Learn More &rarr;
+              </a>
+            </div>
+
+            <div
+              class="flex-shrink-0 w-80 md:w-auto bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 text-center"
+            >
+              <div class="w-full h-65 mx-auto mb-4 overflow-hidden rounded-lg">
+                <img
+                  src="./images/cseAIML/imgi_7_swarnendu.jpg"
+                  alt="Prof. (Dr.) Swarnendu Ghosh"
+                  class="w-full h-full object-cover object-top"
+                />
+              </div>
+
+              <h3 class="text-xl font-bold text-gray-900 mb-1">
+                Prof. (Dr.) Swarnendu Ghosh
+              </h3>
+              <p class="text-sm font-semibold text-blue-600 mb-2">
+                Associate Professor in the Department of CSE (AIML), CSBS
+              </p>
+              <p class="text-xs text-gray-600 mb-4 line-clamp-3">
+                Dr. Swarnendu Ghosh is an Associate Professor at CSE(AIML), CSBS
+                at the Institute of Engineering and Management.
+              </p>
+
+              <a
+                href="#"
+                class="inline-flex items-center justify-center px-6 py-2 text-sm font-medium text-white bg-blue-600 rounded-full hover:bg-blue-700 transition duration-300"
+              >
+                Learn More &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-gray-50 py-16 px-4 font-sans">
+      <div class="container mx-auto max-w-7xl">
+        <h2
+          class="text-5xl font-extrabold text-gray-800 text-center mb-12 uppercase tracking-wider"
+        >
+          OUR OBJECTIVES
+        </h2>
+
+        <div id="objectives-accordion" class="space-y-4">
+          <div
+            class="border border-gray-200 rounded-lg shadow-md bg-white overflow-hidden"
+          >
+            <button
+              class="objective-toggle flex justify-between items-center w-full p-6 text-lg font-semibold text-left text-blue-700 hover:bg-blue-50 transition duration-200 focus:outline-none"
+              aria-expanded="false"
+            >
+              <span class="flex items-center">
+                Continuously endeavor to create...
+                <svg
+                  class="w-5 h-5 ml-2 text-green-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+              </span>
+              <svg
+                class="w-6 h-6 transform transition duration-300 flex-shrink-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              class="objective-content max-h-0 transition-all duration-500 ease-in-out px-6"
+            >
+              <div
+                class="py-4 text-gray-600 text-base border-t border-gray-100"
+              >
+                Continuously endeavor to create and sustain an academic
+                environment with a major focus on research and publication.
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="border border-gray-200 rounded-lg shadow-md bg-white overflow-hidden"
+          >
+            <button
+              class="objective-toggle flex justify-between items-center w-full p-6 text-lg font-semibold text-left text-blue-700 hover:bg-blue-50 transition duration-200 focus:outline-none"
+              aria-expanded="false"
+            >
+              <span class="flex items-center">
+                To imbibe individuals with...
+                <svg
+                  class="w-5 h-5 ml-2 text-green-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+              </span>
+              <svg
+                class="w-6 h-6 transform transition duration-300 flex-shrink-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              class="objective-content max-h-0 transition-all duration-500 ease-in-out px-6"
+            >
+              <div
+                class="py-4 text-gray-600 text-base border-t border-gray-100"
+              >
+                To imbibe individuals with sound knowledge of both theoretical
+                and practical knowledge of Computer Science & Engineering.
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="border border-gray-200 rounded-lg shadow-md bg-white overflow-hidden"
+          >
+            <button
+              class="objective-toggle flex justify-between items-center w-full p-6 text-lg font-semibold text-left text-blue-700 hover:bg-blue-50 transition duration-200 focus:outline-none"
+              aria-expanded="false"
+            >
+              <span class="flex items-center">
+                To Imbibe knowledge of...
+                <svg
+                  class="w-5 h-5 ml-2 text-green-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+              </span>
+              <svg
+                class="w-6 h-6 transform transition duration-300 flex-shrink-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              class="objective-content max-h-0 transition-all duration-500 ease-in-out px-6"
+            >
+              <div
+                class="py-4 text-gray-600 text-base border-t border-gray-100"
+              >
+                To Imbibe knowledge of Data analysis and Artificial Intelligence
+                into the individual students.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const toggles = document.querySelectorAll(".objective-toggle");
+
+        toggles.forEach((toggle) => {
+          toggle.addEventListener("click", () => {
+            const content = toggle.nextElementSibling;
+            const icon = toggle.querySelector("svg:last-child"); // Target the arrow icon
+            const isExpanded = toggle.getAttribute("aria-expanded") === "true";
+
+            // --- Collapse all other open objectives ---
+            document
+              .querySelectorAll(".objective-toggle")
+              .forEach((otherToggle) => {
+                if (
+                  otherToggle !== toggle &&
+                  otherToggle.getAttribute("aria-expanded") === "true"
+                ) {
+                  otherToggle.setAttribute("aria-expanded", "false");
+                  otherToggle.nextElementSibling.style.maxHeight = "0";
+                  otherToggle
+                    .querySelector("svg:last-child")
+                    .classList.remove("rotate-180");
+                }
+              });
+
+            // --- Toggle the clicked objective ---
+            if (isExpanded) {
+              // Collapse it
+              toggle.setAttribute("aria-expanded", "false");
+              content.style.maxHeight = "0";
+              icon.classList.remove("rotate-180");
+            } else {
+              // Expand it
+              toggle.setAttribute("aria-expanded", "true");
+              // Set max-height to the actual scroll height for the slide-down effect
+              content.style.maxHeight = content.scrollHeight + "px";
+              icon.classList.add("rotate-180");
+            }
+          });
+        });
+      });
+    </script>
+
+    <!-- Placements -->
+    <section class="bg-white py-16 px-4 font-sans">
+      <div class="container mx-auto max-w-6xl text-center">
+        <h2
+          class="text-5xl font-extrabold text-blue-700 mb-12 uppercase tracking-wide"
+        >
+          PLACEMENTS
+        </h2>
+
+        <p
+          class="text-xl text-gray-700 leading-relaxed mb-16 max-w-4xl mx-auto"
+        >
+          The University boasts of a robust and successful career services
+          department. Its partnerships with industries ensure that the students
+          have adequate exposure and get rapidly absorbed into professional
+          roles on completion of their studies. At IEM, the focus is on
+          developing a world-class pool of young and talented professionals who
+          are ready to hit the ground running in their respective fields.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+          <div
+            class="bg-gray-100 p-6 rounded-lg shadow-lg border border-gray-200"
+          >
+            
+            <img
+              src="./images/cseAIML/imgi_8_CSBS-DqlREIdP.jpg"
+              alt="Salary Distribution for CSBS Students Graph"
+              class="w-full h-auto rounded-md"
+            />
+          </div>
+
+          <div
+            class="bg-gray-100 p-6 rounded-lg shadow-lg border border-gray-200"
+          >
+            
+            <img
+              src="./images/cseAIML/imgi_9_CSE_AIML-D45W2HAn.jpg"
+              alt="Salary Distribution for CSE AIML Students Graph"
+              class="w-full h-auto rounded-md"
+            />
+          </div>
+          <div
+            class="bg-gray-100 p-6 rounded-lg shadow-lg border border-gray-200"
+          >
+            
+            <img
+              src="./images/cseAIML/imgi_10_Job_Offer_CSBS-CQm-Ky3l.jpg"
+              alt="Salary Distribution for CSE AIML Students Graph"
+              class="w-full h-auto rounded-md"
+            />
+          </div>
+          <div
+            class="bg-gray-100 p-6 rounded-lg shadow-lg border border-gray-200"
+          >
+            
+            <img
+              src="./images/cseAIML/imgi_11_Job_offer_CSE_AIML-BG0mQKkI.jpg"
+              alt="Salary Distribution for CSE AIML Students Graph"
+              class="w-full h-auto rounded-md"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 25+ Programs -->
+    <section class="bg-dark-blue py-8 px-4 font-sans">
+      <style>
+        /* Custom Tailwind Color for the section background */
+        .bg-dark-blue {
+          background-color: #041e42; /* A dark blue/black that closely matches the image */
+        }
+        /* Custom Tailwind class to make the large numbers semi-transparent */
+        .large-number-overlay {
+          color: rgba(
+            255,
+            255,
+            255,
+            0.1
+          ); /* Very light, subtle white overlay */
+          font-size: 8vw; /* Make it large and responsive */
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          z-index: 0;
+          /* line-height: 1; */
+        }
+      </style>
+
+      <div class="container mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center relative">
+          <div class="p-6 relative text-white z-10">
+            <div class="relative inline-block">
+              <span class="large-number-overlay" aria-hidden="true">25+</span>
+              <!-- <p class="text-5xl font-extrabold mb-2" id="stat-programs">
+                <span class="counter-value" data-target="25">0</span>+
+              </p> -->
+            </div>
+            <p class="text-3xl font-semibold">
+              25+ Programs & Specialisations offered
+            </p>
+          </div>
+
+          <div class="p-6 relative text-white z-10">
+            <div class="relative inline-block">
+              <span class="large-number-overlay" aria-hidden="true">19.18</span>
+              <!-- <p class="text-5xl font-extrabold mb-2" id="stat-ctc">
+                <span class="counter-value" data-target="19.18">0.00</span>
+              </p> -->
+            </div>
+            <p class="text-3xl font-semibold">LPA Highest CTC</p>
+          </div>
+
+          <div class="p-6 relative text-white z-10">
+            <div class="relative inline-block">
+              <span class="large-number-overlay" aria-hidden="true">100%</span>
+              <!-- <p class="text-5xl font-extrabold mb-2" id="stat-placements">
+                <span class="counter-value" data-target="100">0</span>%
+              </p> -->
+            </div>
+            <p class="text-3xl font-semibold">Placements</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="bg-gray-50 py-16 px-4 font-sans">
+      <div class="container mx-auto max-w-4xl">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">
+          Frequently Asked Questions
+        </h2>
+
+        <div id="faq-accordion" class="space-y-4">
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-200"
+          >
+            <button
+              class="faq-question flex justify-between items-center w-full p-5 text-left text-lg font-semibold text-blue-700 hover:text-blue-800 transition duration-150"
+              aria-expanded="false"
+              aria-controls="answer-1"
+            >
+              <span>Which is the best AIML college in Kolkata?</span>
+              <svg
+                class="w-5 h-5 transition-transform duration-300 transform"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              id="answer-1"
+              class="faq-answer hidden px-5 pb-5 text-gray-600"
+            >
+              <p>
+                IEM is widely regarded as one of the best institutions for AIML
+                in Kolkata due to its comprehensive curriculum, experienced
+                faculty, and strong industry ties, ensuring excellent placement
+                opportunities.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-200"
+          >
+            <button
+              class="faq-question flex justify-between items-center w-full p-5 text-left text-lg font-semibold text-blue-700 hover:text-blue-800 transition duration-150"
+              aria-expanded="false"
+              aria-controls="answer-2"
+            >
+              <span>Does IEM provide placements after AIML course?</span>
+              <svg
+                class="w-5 h-5 transition-transform duration-300 transform"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              id="answer-2"
+              class="faq-answer hidden px-5 pb-5 text-gray-600"
+            >
+              <p>
+                Yes, IEM has a robust placement cell and a proven track record
+                of placing AIML graduates in top multinational companies and
+                leading tech firms. Placement preparation is integrated into the
+                curriculum.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-200"
+          >
+            <button
+              class="faq-question flex justify-between items-center w-full p-5 text-left text-lg font-semibold text-blue-700 hover:text-blue-800 transition duration-150"
+              aria-expanded="false"
+              aria-controls="answer-3"
+            >
+              <span>How can I apply for admission in AIML at IEM Kolkata?</span>
+              <svg
+                class="w-5 h-5 transition-transform duration-300 transform"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              id="answer-3"
+              class="faq-answer hidden px-5 pb-5 text-gray-600"
+            >
+              <p>
+                Admission typically involves checking eligibility criteria
+                (usually based on 10+2 marks and entrance exam scores like
+                WBJEE/JEE Main), filling out the online application form, and
+                participating in the counseling process.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-200"
+          >
+            <button
+              class="faq-question flex justify-between items-center w-full p-5 text-left text-lg font-semibold text-blue-700 hover:text-blue-800 transition duration-150"
+              aria-expanded="false"
+              aria-controls="answer-4"
+            >
+              <span
+                >What makes IEM the best machine learning institute in
+                Kolkata?</span
+              >
+              <svg
+                class="w-5 h-5 transition-transform duration-300 transform"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              id="answer-4"
+              class="faq-answer hidden px-5 pb-5 text-gray-600"
+            >
+              <p>
+                IEM distinguishes itself through cutting-edge research labs,
+                industry-aligned training programs, regular workshops with tech
+                leaders, and a highly competitive environment that fosters
+                innovation in Machine Learning and AI.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const questions = document.querySelectorAll(".faq-question");
+
+        questions.forEach((question) => {
+          question.addEventListener("click", () => {
+            const answer = question.nextElementSibling;
+            const icon = question.querySelector("svg");
+
+            const isExpanded =
+              question.getAttribute("aria-expanded") === "true";
+
+            // Close all answers first (Accordion behavior)
+            questions.forEach((q) => {
+              if (q !== question) {
+                q.setAttribute("aria-expanded", "false");
+                q.nextElementSibling.classList.add("hidden");
+                q.querySelector("svg").classList.remove("rotate-180");
+              }
+            });
+
+            // Toggle the current answer
+            if (isExpanded) {
+              answer.classList.add("hidden");
+              icon.classList.remove("rotate-180");
+              question.setAttribute("aria-expanded", "false");
+            } else {
+              answer.classList.remove("hidden");
+              icon.classList.add("rotate-180");
+              question.setAttribute("aria-expanded", "true");
+            }
+          });
+        });
+      });
+    </script>
+
+    <!-- Top Recruiters -->
+    <section class="bg-white py-12 px-4 font-sans">
+      <div class="container mx-auto">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">
+          Top Recruiters
+        </h2>
+
+        <div class="relative flex items-center group">
+          <button
+            id="recruiter-slide-left"
+            class="absolute left-0 z-10 p-3 bg-gray-100 rounded-full shadow-md text-gray-700 opacity-0 group-hover:opacity-100 transition duration-300 hover:bg-gray-200"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M15 19l-7-7 7-7"
+              ></path>
+            </svg>
+          </button>
+
+          <div
+            id="recruiter-logos-wrapper"
+            class="flex overflow-x-hidden whitespace-nowrap space-x-12 p-4 w-full justify-start items-center scroll-smooth"
+          >
+            <div id="logo-track-1" class="flex whitespace-nowrap space-x-12">
+              <div
+                class="flex-shrink-0 w-48 h-20 flex items-center justify-center"
+              >
+                <img
+                  src="./images/cseAIML/imgi_12_1361822.png"
+                  alt="Amex Logo"
+                  class="max-h-full max-w-full object-contain filter hover:grayscale-0 transition duration-300"
+                />
+              </div>
+              <div
+                class="flex-shrink-0 w-48 h-20 flex items-center justify-center"
+              >
+                <img
+                  src="./images/cseAIML/imgi_13_wiXtq4NPpGbNf6PEHTT4hg.jpg"
+                  alt="Capgemini Logo"
+                  class="max-h-full max-w-full object-contain filter hover:grayscale-0 transition duration-300"
+                />
+              </div>
+              <div
+                class="flex-shrink-0 w-48 h-20 flex items-center justify-center"
+              >
+                <img
+                  src="./images/cseAIML/imgi_17_bG9jYWw6Ly8vbG9nb3Mvb3JpZ2luYWxzL2NvZ25pemFudC5qcGc.png"
+                  alt="Cognizant Logo"
+                  class="max-h-full max-w-full object-contain filter hover:grayscale-0 transition duration-300"
+                />
+              </div>
+              <div
+                class="flex-shrink-0 w-48 h-20 flex items-center justify-center"
+              >
+                <img
+                  src="./images/cseAIML/imgi_16_images.png"
+                  alt="TCS Logo"
+                  class="max-h-full max-w-full object-contain filter hover:grayscale-0 transition duration-300"
+                />
+              </div>
+              <div
+                class="flex-shrink-0 w-48 h-20 flex items-center justify-center"
+              >
+                <img
+                  src="./images/cseAIML/imgi_15_Amex-Banner-Image-2.jpg"
+                  alt="Wipro Logo"
+                  class="max-h-full max-w-full object-contain filter hover:grayscale-0 transition duration-300"
+                />
+              </div>
+            </div>
+
+            <div id="logo-track-2" class="flex whitespace-nowrap space-x-12">
+              <div
+                class="flex-shrink-0 w-48 h-20 flex items-center justify-center"
+              >
+                <img
+                  src="./images/cseAIML/imgi_12_1361822.png"
+                  alt="Amex Logo"
+                  class="max-h-full max-w-full object-contain filter hover:grayscale-0 transition duration-300"
+                />
+              </div>
+              <div
+                class="flex-shrink-0 w-48 h-20 flex items-center justify-center"
+              >
+                <img
+                  src="./images/cseAIML/imgi_13_wiXtq4NPpGbNf6PEHTT4hg.jpg"
+                  alt="Capgemini Logo"
+                  class="max-h-full max-w-full object-contain filter hover:grayscale-0 transition duration-300"
+                />
+              </div>
+              <div
+                class="flex-shrink-0 w-48 h-20 flex items-center justify-center"
+              >
+                <img
+                  src="./images/cseAIML/imgi_17_bG9jYWw6Ly8vbG9nb3Mvb3JpZ2luYWxzL2NvZ25pemFudC5qcGc.png"
+                  alt="Cognizant Logo"
+                  class="max-h-full max-w-full object-contain filter hover:grayscale-0 transition duration-300"
+                />
+              </div>
+              <div
+                class="flex-shrink-0 w-48 h-20 flex items-center justify-center"
+              >
+                <img
+                  src="./images/cseAIML/imgi_16_images.png"
+                  alt="TCS Logo"
+                  class="max-h-full max-w-full object-contain filter hover:grayscale-0 transition duration-300"
+                />
+              </div>
+              <div
+                class="flex-shrink-0 w-48 h-20 flex items-center justify-center"
+              >
+                <img
+                  src="./images/cseAIML/imgi_15_Amex-Banner-Image-2.jpg"
+                  alt="Wipro Logo"
+                  class="max-h-full max-w-full object-contain filter hover:grayscale-0 transition duration-300"
+                />
+              </div>
+            </div>
+          </div>
+
+          <button
+            id="recruiter-slide-right"
+            class="absolute right-0 z-10 p-3 bg-gray-100 rounded-full shadow-md text-gray-700 opacity-0 group-hover:opacity-100 transition duration-300 hover:bg-gray-200"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // JAVASCRIPT FOR TOP RECRUITERS SLIDER FUNCTIONALITY (Continuous Motion + Manual Controls)
+      document.addEventListener("DOMContentLoaded", () => {
+        const wrapper = document.getElementById("recruiter-logos-wrapper");
+        const track1 = document.getElementById("logo-track-1");
+        const track2 = document.getElementById("logo-track-2");
+        const slideLeftButton = document.getElementById("recruiter-slide-left");
+        const slideRightButton = document.getElementById(
+          "recruiter-slide-right"
+        );
+
+        let animationFrameId;
+        let scrollSpeed = 2.5; // Adjust this value (pixels per frame) for speed. 0.5 is slow.
+        let isPaused = false;
+
+        // Check if both tracks exist before proceeding
+        if (!track1 || !track2) return;
+
+        // Duplicate content length is the length of one track
+        const contentWidth = track1.scrollWidth + 48; // +48 for the default space-x-12 (3rem)
+
+        // Function for the automatic continuous scroll (the motion effect)
+        function autoScroll() {
+          if (!isPaused) {
+            // Scroll the container slightly to the right
+            wrapper.scrollLeft += scrollSpeed;
+
+            // Check if we've scrolled past the first set of logos
+            // If so, instantly reset scroll position to simulate an infinite loop
+            if (wrapper.scrollLeft >= contentWidth) {
+              wrapper.scrollLeft = 0;
+            }
+          }
+          animationFrameId = requestAnimationFrame(autoScroll);
+        }
+
+        // Start the motion slider
+        autoScroll();
+
+        // --- Manual Control Functions (for the arrows) ---
+
+        // Stop continuous motion when hovering over the slider
+        wrapper.addEventListener("mouseenter", () => {
+          isPaused = true;
+        });
+        wrapper.addEventListener("mouseleave", () => {
+          isPaused = false;
+        });
+
+        // Also pause motion if an arrow is clicked for a moment
+        const handleManualScroll = (direction) => {
+          isPaused = true; // Pause auto scroll
+
+          const scrollAmount = 500; // Manual scroll distance
+          wrapper.scrollBy({
+            left: direction === "right" ? scrollAmount : -scrollAmount,
+            behavior: "smooth",
+          });
+
+          // Resume auto scroll after a brief delay
+          setTimeout(() => {
+            isPaused = false;
+          }, 1000); // 1 second delay before resuming motion
+        };
+
+        slideRightButton.addEventListener("click", () =>
+          handleManualScroll("right")
+        );
+        slideLeftButton.addEventListener("click", () =>
+          handleManualScroll("left")
+        );
+
+        // Optional: Pause motion when a logo is hovered over (to view the logo without it moving)
+        wrapper.querySelectorAll("img").forEach((logo) => {
+          logo.addEventListener("mouseenter", () => {
+            isPaused = true;
+          });
+          logo.addEventListener("mouseleave", () => {
+            isPaused = false;
+          });
+        });
+      });
+    </script>
+
+    <footer class="bg-[#003366] text-white pt-12 pb-6 font-sans">
+      <div class="container mx-auto px-4">
+        <div
+          class="flex flex-wrap justify-between border-b border-gray-700 pb-10 mb-8"
+        >
+          <div class="w-full sm:w-1/2 lg:w-1/4 mb-8 lg:mb-0">
+            <h4 class="text-lg font-semibold border-l-4 border-white pl-4 mb-5">
+              Our Campuses
+            </h4>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >UEM Kolkata</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >UEM Jaipur</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >IEM Gurukul Campus</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >IEM Management Campus</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >IEM Ashram Campus</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >IEM Public School</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="w-full sm:w-1/2 lg:w-1/4 mb-8 lg:mb-0">
+            <h4 class="text-lg font-semibold border-l-4 border-white pl-4 mb-5">
+              Statutory Committees of College
+            </h4>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >Grievance Redressal Committee Member List</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >MOM of the Student grievance cell</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >Anti Ragging Committee Member List</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >MOM of Anti Ragging Committee</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >Internal Complaint Committee Member list</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >MOM of ICC</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >SC/ST/Minority Committee member list</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="w-full sm:w-1/2 lg:w-1/4 mb-8 lg:mb-0">
+            <h4 class="text-lg font-semibold border-l-4 border-white pl-4 mb-5">
+              News and Media
+            </h4>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >IEM Blog</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >Events</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >Media Coverage</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >News Bulletin</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="w-full sm:w-1/2 lg:w-1/4 mb-8 lg:mb-0">
+            <h4 class="text-lg font-semibold border-l-4 border-white pl-4 mb-5">
+              Important Links
+            </h4>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >NIRF</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >NAAC SSR</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >RTI</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >Feedback Analysis</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >Strategic plan</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >Scholarship and Incentive Schemes</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-300 transition duration-150"
+                  >Policy Documents</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <h5 class="text-sm uppercase mb-4 tracking-wider">Social Links</h5>
+
+          <div class="flex justify-center space-x-6 text-xl mb-6">
+            <a href="#" class="hover:text-gray-300 transition duration-150"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="hover:text-gray-300 transition duration-150"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="hover:text-gray-300 transition duration-150"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a href="#" class="hover:text-gray-300 transition duration-150"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="hover:text-gray-300 transition duration-150"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+          </div>
+
+          <hr class="border-gray-700 mb-4" />
+
+          <p class="text-xs text-gray-400 mb-2">
+            Copyright &copy;2025. Designed by IEMA Research & Development Pvt.
+            Ltd.
+          </p>
+          <div class="text-xs space-x-4">
+            <a href="#" class="text-gray-400 hover:text-gray-300"
+              >Terms of Use</a
+            >
+            <a href="#" class="text-gray-400 hover:text-gray-300"
+              >Privacy Policy</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

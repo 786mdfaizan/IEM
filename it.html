@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IT</title>
+    <link rel="icon" type="image/png" href="./images/banner/imgi_1_logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="flex min-h-screen w-full">
+    <!-- Sidebar -->
+    <aside
+      class="w-64 h-screen bg-white shadow-xl border-r border-gray-200 flex-shrink-0 fixed top-0 left-0 overflow-y-auto z-50"
+    >
+      <div class="p-6">
+        <div class="flex flex-col items-center mb-6">
+          <img
+            src="./images/banner/imgi_1_logo.png"
+            alt="IEM Logo"
+            class="h-10 w-auto mb-2"
+          />
+          <h1 class="mt-5 text-3xl font-medium text-gray-800 tracking-tight">
+            CSE (IOTCSBT)
+          </h1>
+        </div>
+        <hr class="my-4 border-gray-300" />
+
+        <nav class="space-y-2">
+          <a
+            href="#"
+            class="block text-gray-700 font-medium hover:text-blue-600 transition duration-150"
+          >
+            Home
+          </a>
+
+          <div class="group">
+            <button
+              id="academics-button"
+              class="w-full flex justify-between items-center text-gray-700 font-medium hover:text-blue-600 py-1 transition duration-150 focus:outline-none"
+            >
+              Academics
+              <svg
+                id="academics-icon"
+                class="w-5 h-5 text-gray-500 transition duration-150 transform rotate-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              id="academics-dropdown"
+              class="pl-4 pt-1 space-y-2 overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+            >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Curriculum</a
+              >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Routine</a
+              >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Infrastructure</a
+              >
+            </div>
+          </div>
+
+          <div class="group">
+            <button
+              id="students-button"
+              class="w-full flex justify-between items-center text-gray-700 font-medium hover:text-blue-600 py-1 transition duration-150 focus:outline-none"
+            >
+              Students's Corner
+              <svg
+                id="students-icon"
+                class="w-5 h-5 text-gray-500 transition duration-150 transform rotate-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              id="students-dropdown"
+              class="pl-4 pt-1 space-y-2 overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+            >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Students Chapters</a
+              >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Study Materials</a
+              >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Students Achievements</a
+              >
+            </div>
+          </div>
+
+          <div class="group">
+            <button
+              id="announcements-button"
+              class="w-full flex justify-between items-center text-gray-700 font-medium hover:text-blue-600 py-1 transition duration-150 focus:outline-none"
+            >
+              Announcements
+              <svg
+                id="announcements-icon"
+                class="w-5 h-5 text-gray-500 transition duration-150 transform rotate-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              id="announcements-dropdown"
+              class="pl-4 pt-1 space-y-2 overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+            >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Circulars</a
+              >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Events</a
+              >
+            </div>
+          </div>
+
+          <div class="group">
+            <button
+              id="research-button"
+              class="w-full flex justify-between items-center text-gray-700 font-medium hover:text-blue-600 py-1 transition duration-150 focus:outline-none"
+            >
+              Research
+              <svg
+                id="research-icon"
+                class="w-5 h-5 text-gray-500 transition duration-150 transform rotate-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              id="research-dropdown"
+              class="pl-4 pt-1 space-y-2 overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+            >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Publications</a
+              >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Projects</a
+              >
+            </div>
+          </div>
+
+          <div class="group">
+            <button
+              id="miscellaneous-button"
+              class="w-full flex justify-between items-center text-gray-700 font-medium hover:text-blue-600 py-1 transition duration-150 focus:outline-none"
+            >
+              Miscellaneous
+              <svg
+                id="miscellaneous-icon"
+                class="w-5 h-5 text-gray-500 transition duration-150 transform rotate-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              id="miscellaneous-dropdown"
+              class="pl-4 pt-1 space-y-2 overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+            >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >Gallery</a
+              >
+              <a
+                href="#"
+                class="block text-gray-700 font-medium hover:text-blue-500 transition duration-150"
+                >FAQ</a
+              >
+            </div>
+          </div>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Header -->
+    <main class="flex-grow ml-64">
+      <header
+        class="relative h-50 flex items-center justify-between pt-16 pb-20 px-16 text-white"
+        style="background-image: linear-gradient(to right, #0072b2, #00bcd4)"
+      >
+        <div class="flex flex-col justify-center max-w-2xl">
+          <h1 class="text-3xl font-semibold leading-snug">
+            Department of Computer Science Engineering (IoT, Cyber Security &
+            Blockchain Technology)
+          </h1>
+          <p class="mt-2 text-lg">
+            Institute of Engineering and Management, Kolkata
+          </p>
+        </div>
+
+        <div class="flex-shrink-0 ml-8">
+          <img
+            src="./images/cse/iem_cse_logo.jpg"
+            alt="IEM Logo Large"
+            class="h-40 w-60"
+          />
+        </div>
+
+        <button class="absolute top-4 right-4 text-white hover:text-gray-200">
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+            ></path>
+          </svg>
+        </button>
+      </header>
+
+      <!-- <div
+        class="bg-white text-green-700 py-2 overflow-hidden border-b border-gray-300"
+      >
+        <div class="flex whitespace-nowrap animate-scroll">
+          <span class="px-6 font-semibold flex items-center">
+            <span class="font-bold italic mr-2">
+              Seminar on "Journey of a Kolkata based startup from college campus
+              to funding in Shark Tank"
+            </span>
+            <a
+              href="#"
+              class="text-blue-600 font-bold underline hover:text-blue-800"
+              >Register Now</a
+            >
+            <span class="px-10"></span>
+          </span>
+
+          <span class="px-6 font-semibold flex items-center">
+            <span class="font-bold italic mr-2">
+              Seminar on "Journey of a Kolkata based startup from college campus
+              to funding in Shark Tank"
+            </span>
+            <a
+              href="#"
+              class="text-blue-600 font-bold underline hover:text-blue-800"
+              >Register Now</a
+            >
+            <span class="px-10"></span>
+          </span>
+
+          <span class="px-6 font-semibold flex items-center">
+            <span class="font-bold italic mr-2">
+              Seminar on "Journey of a Kolkata based startup from college campus
+              to funding in Shark Tank"
+            </span>
+            <a
+              href="#"
+              class="text-blue-600 font-bold underline hover:text-blue-800"
+              >Register Now</a
+            >
+          </span>
+        </div>
+      </div> -->
+
+      <!-- About department section -->
+      <section class="p-8">
+        <h2 class="text-3xl font-bold text-center text-blue-800 mb-6">
+          About the Department
+        </h2>
+
+        <div class="space-y-4 text-gray-700 leading-relaxed text-base">
+          <p class="flex">
+            <span class="mr-2 text-xl text-black">•</span>
+            The Dept. of Information Technology, at the Institute of Engineering
+            and Management (IEM), Salt Lake, Kolkata came into existence in 1999
+            with a Vision “To produce Creators of Creative Technological
+            Solutions” for the benefit of Engineering, Science and Technology
+            and the Nation on a larger scale. It has always strived to fulfill
+            its Mission to impart Value Based Education and promote Research and
+            Development at the International level.
+          </p>
+
+          <p class="flex">
+            <span class="mr-2 text-xl text-black">•</span>
+            The Dept. of Information Technology has received Accreditation twice
+            by the NBA and has since been running its programs successfully.
+          </p>
+
+          <p class="flex">
+            <span class="mr-2 text-xl text-black">•</span>
+            The Dept. of Information Technology began with its first batch of 40
+            students for the B.Tech Course. The student intake for the Under
+            Graduate Course gradually increased from 40 to 60 seats in 2001 and
+            presently admits 120.
+          </p>
+
+          <p class="flex">
+            <span class="mr-2 text-xl text-black">•</span>
+            The Department achieved another feather in its cap with the
+            initiation of the Post Graduate Course (M.Tech) in 2011. Since its
+            inception, the Dept. of Information Technology has been
+            strengthening its resources and providing state of the art
+            facilities to foster the spirit of learning and development of
+            professional skills.
+          </p>
+
+          <p class="flex">
+            <span class="mr-2 text-xl text-black">•</span>
+            The IT Dept. makes full utilisation of its 7 Laboratories in its
+            attempt to put into practice theoretical concepts and getting the
+            students industry ready. It also encourages students to take up
+            challenging projects and internships at the National and
+            International level in order to fine-tune their technical skills.
+          </p>
+
+          <p class="flex">
+            <span class="mr-2 text-xl text-black">•</span>
+            The Dept provides opportunities for them to join various student
+            chapters such as NEN, SPIE, and OSA etc. in addition to other
+            extracurricular activities. It has opened avenues to promote
+            Entrepreneurship among students and instill in them the concept of
+            Corporate Social Responsibility. In its attempt to pursue excellence
+            and explore greener pastures, the Dept. hosts a strong team of
+            qualified and experienced Faculty Members who work in co-ordination
+            with the budding engineers.
+          </p>
+        </div>
+
+        <div
+          class="mt-10 bg-gray-200 p-4 shadow-lg rounded-lg flex justify-center items-center"
+          style="min-height: 250px"
+        >
+          <p class="text-gray-500 italic">
+            Placeholder for Seminar/Video Screens
+          </p>
+        </div>
+      </section>
+
+      <!-- Message from HOD Section -->
+      <section class="p-8 mt-12 max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold text-center text-blue-800 mb-10">
+          Message from HOD
+        </h2>
+
+        <div class="md:flex md:space-x-8 items-start">
+          <div
+            class="flex-shrink-0 mb-6 md:mb-0 w-full max-w-[250px] mt-5 mx-auto md:mx-0"
+          >
+            <img
+              src="./images/cse/unnamed (1).jpg"
+              alt="Prof. Dr. Moutushi Singh, PhD"
+              class="w-full h-auto object-cover border-2 border-gray-300 rounded-lg shadow-md"
+            />
+          </div>
+
+          <div class="flex-grow">
+            <div class="mb-6 text-center md:text-left">
+              <h3 class="text-xl font-bold text-gray-800 mb-1">
+                Prof. Dr. Moutushi Singh, PhD
+              </h3>
+              <p class="text-sm text-gray-600">
+                Head of the Department of Information Technology<br />
+                Institute of Engineering and Management<br />
+                Y-12 Salt Lake Electronics Complex, Sector – V,<br />
+                Kolkata – 700091<br />
+                Email ID:
+                <a
+                  href="mailto:moutushi.singh@iemcal.com"
+                  class="text-blue-600 hover:underline"
+                  >moutushi.singh@iemcal.com</a
+                >
+              </p>
+            </div>
+
+            <blockquote
+              class="italic text-gray-700 leading-relaxed border-l-4 border-blue-600 pl-4 py-2"
+            >
+              "I invite you to explore our website and get more information
+              about our distinguished academic programs, state of the art
+              facilities, and dedicated faculty members. It will give you our
+              clear intention and commitment towards excellence and quality.
+              Thanks to the efforts of our researchers, teachers, and our
+              students too, we persevere to play a primary role in our
+              discipline, both nationally and internationally."
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="p-8 mt-12 max-w-7xl mx-auto bg-gray-200 shadow-md">
+        <!-- <h2 class="text-3xl font-bold text-center text-blue-800 mb-6">About the Department</h2> -->
+
+        <div class="space-y-6 text-gray-700 leading-relaxed text-base">
+          <p class="text-xl italic font-medium mb-4">
+            "It gives me colossal pride and pleasure to introduce the Department
+            of Computer Science & Engineering with specialization in Internet of
+            Things, Cyber Security & Blockchain Technology. The Department was
+            founded in 2020."
+          </p>
+
+          <ul class="space-y-4">
+            <li class="flex">
+              <span class="mr-2 text-xl text-black">•</span>
+              CSE (IOTCSBT) is the most booming discipline that fosters at the
+              cross road of new drifts in computer science. Department of CSE
+              (IOTCSBT) is dedicated to excel in outcome based teaching,
+              skilling and implanting a sense of pride and confidence in our
+              students. Our objective is to make budding engineers with the
+              latest technical knowledge and expertise by providing them with
+              the best teaching faculty, lab amenities, outstanding development
+              environment and admirable infrastructure.
+            </li>
+            <li class="flex">
+              <span class="mr-2 text-xl text-black">•</span>
+              The syllabus is designed in a way to strike a balance between
+              professional knowledge and personal skills. All the academic
+              programs are periodically reviewed and updated to incorporate the
+              latest trends in Industry 4.0 driven society.
+            </li>
+            <li class="flex">
+              <span class="mr-2 text-xl text-black">•</span>
+              We are proud of our strong academic programs, which are based on
+              theoretical and practical knowledge and match well with the
+              requirements and demands of the industry.
+            </li>
+            <li class="flex">
+              <span class="mr-2 text-xl text-black">•</span>
+              Numerous technical and non-technical Seminars, Workshops,
+              Competitions are arranged and organized by the department &
+              students to witness the embryonic talent and offer professional
+              openings to the students. Our motivation is aimed at nurturing
+              students to provide technical skills, professional grooming and
+              guidance by proper mentoring. We as a team determined to take the
+              department to reach greater heights of success and glory and
+              prepare for the forthcoming challenges.
+            </li>
+            <li class="flex">
+              <span class="mr-2 text-xl text-black">•</span>
+              We are committed to students by offering short term courses and
+              pre placement training classes that foster critical and analytical
+              thinking and build the necessary skills to succeed in the
+              industry. Sitting head-on in an Engineering Faculty, the
+              Department of CSE (IOTCSBT) is focused on inventing innovative,
+              correct solutions to hard problems, whilst ensuring optimal
+              execution of the solutions with the aspiration to create patents.
+              We regularly conduct entrepreneurship development programs which
+              aim to train the engineering graduates in the essentials of
+              conceiving, planning, initiating and launching an economic
+              activity or an enterprise successfully.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Explore Department Section -->
+      <section class="p-8 bg-gray-50">
+        <h2 class="text-3xl font-bold text-center text-blue-800 mb-12">
+          Explore Our Department
+        </h2>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto"
+        >
+          <div class="text-center p-4">
+            <div
+              class="w-32 h-32 mx-auto mb-4 bg-blue-600 rounded-full flex items-center justify-center shadow-xl"
+            >
+              <svg
+                class="w-16 h-16 text-black"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 3L1 12h3v8h6v-6h4v6h6v-8h3L12 3zm0 5.69L17.5 12h-11L12 8.69zM15 14h-6v4h6v-4z"
+                />
+              </svg>
+            </div>
+
+            <h3 class="text-xl font-bold text-blue-800 uppercase mb-2">
+              Campus
+            </h3>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              All round excellence in management and engineering discipline is
+              attained only by close interaction with the allied industries. To
+              facilitate close interaction of modern industries, as well as to
+              draw upon the vast academic & professional resources of a vibrant
+              industrial sector.
+            </p>
+          </div>
+
+          <div class="text-center p-4">
+            <div
+              class="w-32 h-32 mx-auto mb-4 bg-blue-600 rounded-full flex items-center justify-center shadow-xl"
+            >
+              <svg
+                class="w-16 h-16 text-black"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2L2 7v10l10 5 10-5V7L12 2zm0 15.9L4 13.9V8.1L12 4.1l8 4v5.8l-8 4zm0-2.8l-6-3v-4.2l6-3 6 3v4.2l-6 3z"
+                />
+              </svg>
+            </div>
+
+            <h3 class="text-xl font-bold text-blue-800 uppercase mb-2">
+              Placement
+            </h3>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              The educational group has strong placement cell. Four placement
+              officers under the chairmanship of the Institute’s director work
+              as placement cell. Very effective Campus Interview is a regular
+              feature of the institute.
+            </p>
+          </div>
+
+          <div class="text-center p-4">
+            <div
+              class="w-32 h-32 mx-auto mb-4 bg-blue-600 rounded-full flex items-center justify-center shadow-xl"
+            >
+              <svg
+                class="w-16 h-16 text-black"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.93 0 3.5 1.57 3.5 3.5S13.93 12 12 12s-3.5-1.57-3.5-3.5S10.07 5 12 5zm-3 8c-2.42 0-7 1.21-7 3.5V19h14v-2.5c0-2.29-4.58-3.5-7-3.5z"
+                />
+              </svg>
+            </div>
+
+            <h3 class="text-xl font-bold text-blue-800 uppercase mb-2">
+              Faculty
+            </h3>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              The educational community holds that having good teachers and good
+              students together is the fundamental and crucial component of
+              obtaining academic greatness. Our faculty, which includes
+              professors from prestigious universities like IIT Kharagpur and
+              IIM Kolkata, is what makes us strong. Academicians, professionals,
+              and business dignitaries are all there. The educational community
+              is a true realm of the top professors, who have the spirit and
+              standards to get.
+            </p>
+          </div>
+
+          <div class="text-center p-4">
+            <div
+              class="w-32 h-32 mx-auto mb-4 bg-blue-600 rounded-full flex items-center justify-center shadow-xl"
+            >
+              <svg
+                class="w-16 h-16 text-black"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5zM17 19H7V5h10v14zm-5-8.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5z"
+                />
+              </svg>
+            </div>
+
+            <h3 class="text-xl font-bold text-blue-800 uppercase mb-2">
+              Digital Library
+            </h3>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              A beautiful & modern library well updated books, journals &
+              multimedia learning aids, provides the student an opportunities to
+              keep themselves well versed with all engineering & management
+              related information. IEM group has excellent library with over
+              1,50,000 books, journals, magazines & e-journals for complementing
+              the academic endeavors.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="bg-white p-8 mt-12 border-t border-gray-300">
+        <div class="max-w-7xl mx-auto text-center space-y-3">
+          <div class="text-lg font-semibold space-y-1">
+            <p>
+              <a
+                href="http://iem.edu.in/"
+                class="text-blue-600 hover:text-blue-800 transition duration-150"
+                target="_blank"
+              >
+                Visit IEM Website : iem.edu.in/
+              </a>
+            </p>
+            <p>
+              <a
+                href="http://www.iemlearning.com/"
+                class="text-blue-600 hover:text-blue-800 transition duration-150"
+                target="_blank"
+              >
+                Visit IEM E-Learning Website : www.iemlearning.com/
+              </a>
+            </p>
+          </div>
+
+          <hr class="w-24 mx-auto border-gray-400 my-4" />
+
+          <div class="text-sm space-y-1">
+            <p class="text-blue-600">
+              © Copyright 2022 IEM CSE(IOT&SCBT) Department
+            </p>
+            <p class="text-blue-600">
+              Design and Developed by Pritha Saha, Soham Chakraborty and Kaustav
+              Giri
+            </p>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Sidebar dropdown js -->
+    <script>
+      // --- Reusable Toggle Function ---
+      function setupDropdownToggle(buttonId, dropdownId, iconId) {
+        const button = document.getElementById(buttonId);
+        const dropdown = document.getElementById(dropdownId);
+        const iconPath = document.querySelector(`#${iconId} path`);
+        const icon = document.getElementById(iconId);
+
+        // Define the open state class and icon paths
+        const MAX_HEIGHT_CLASS = "max-h-96";
+        const ICON_DOWN_PATH = "M19 9l-7 7-7-7"; // Chevron Down (Closed)
+        const ICON_UP_PATH = "M5 15l7-7 7 7"; // Chevron Up (Open)
+
+        button.addEventListener("click", () => {
+          // Toggle visibility (max-h-0 <-> max-h-96)
+          const isOpen = dropdown.classList.toggle(MAX_HEIGHT_CLASS);
+
+          // Toggle button text and icon color
+          button.classList.toggle("text-gray-700");
+          button.classList.toggle("text-blue-600");
+          icon.classList.toggle("text-gray-500");
+          icon.classList.toggle("text-blue-600");
+
+          // Change icon direction
+          if (isOpen) {
+            iconPath.setAttribute("d", ICON_UP_PATH);
+          } else {
+            iconPath.setAttribute("d", ICON_DOWN_PATH);
+          }
+        });
+      }
+
+      // --- Apply the function to all five sections ---
+      setupDropdownToggle(
+        "academics-button",
+        "academics-dropdown",
+        "academics-icon"
+      );
+      setupDropdownToggle(
+        "students-button",
+        "students-dropdown",
+        "students-icon"
+      );
+      setupDropdownToggle(
+        "announcements-button",
+        "announcements-dropdown",
+        "announcements-icon"
+      );
+      setupDropdownToggle(
+        "research-button",
+        "research-dropdown",
+        "research-icon"
+      );
+      setupDropdownToggle(
+        "miscellaneous-button",
+        "miscellaneous-dropdown",
+        "miscellaneous-icon"
+      );
+    </script>
+
+    <!-- Running adds js -->
+    <script>
+      // tailwind.config.js
+      module.exports = {
+        // ... other configuration ...
+        theme: {
+          extend: {
+            animation: {
+              // Register the custom animation name
+              scroll: "scroll 20s linear infinite",
+            },
+            keyframes: {
+              // Define the steps of the custom animation
+              scroll: {
+                "0%": { transform: "translateX(0)" },
+                "100%": { transform: "translateX(-50%)" },
+              },
+            },
+          },
+        },
+        // ... other configuration ...
+      };
+    </script>
+  </body>
+</html>

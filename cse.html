@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computer Science Engineering</title>
+    <link rel="icon" type="image/png" href="./images/cse/imgi_1_IEM_logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom styles for the green line under "Our Mission" */
+      .mission-heading-underline {
+        position: relative;
+        display: inline-block;
+      }
+      .mission-heading-underline::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -5px; /* Adjust as needed */
+        width: 100%;
+        height: 3px;
+        background-color: #4caf50; /* A shade of green */
+      }
+
+      /* Custom style for the subtle border/shadow effect on the cards */
+      .mission-card {
+        border: 1px solid rgba(0, 0, 0, 0.05); /* Light border */
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03),
+          0 2px 4px -2px rgba(0, 0, 0, 0.03); /* Subtle shadow */
+      }
+      /* Custom styles for the green line under the heading */
+      .department-heading-underline {
+        position: relative;
+        display: inline-block;
+      }
+      .department-heading-underline::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -5px; /* Adjust as needed */
+        width: 100%;
+        height: 3px;
+        /* Using a shade of green that appears in the image */
+        background-color: #4caf50;
+      }
+      /* Custom styles for the green line under the heading */
+      .vision-heading-underline {
+        position: relative;
+        display: inline-block;
+      }
+      .vision-heading-underline::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -5px; /* Adjust as needed */
+        width: 100%;
+        height: 3px;
+        /* Using a shade of green that appears in the image */
+        background-color: #4caf50;
+      }
+
+      /* Adjusting the container padding for the overall look */
+      .vision-container {
+        padding: 4rem 1rem;
+      }
+
+      /* Orange accent approximation at the bottom-left */
+      .orange-accent::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 30px;
+        height: 30px;
+        /* Creates a partial arc/corner look */
+        border-bottom: 4px solid #f97316; /* Tailwind orange-500 */
+        border-left: 4px solid #f97316;
+        border-top-left-radius: 10px;
+      }
+    </style>
+  </head>
+  <body class="bg-white">
+    <div class="bg-[#eefbf3]">
+      <!-- Navbar -->
+      <nav
+        class="flex items-center justify-between px-10 py-4 border border-green-100 rounded-xl shadow-sm bg-[#eefbf3]"
+      >
+        <!-- Left Section: Logo and Department Name -->
+        <div class="flex items-center space-x-3">
+          <img src="./images/cse/imgi_2_logo.png" alt="IEM Logo" class="h-10" />
+        </div>
+
+        <!-- Center Section: Nav Links -->
+        <ul
+          class="flex items-center space-x-8 text-lg font-medium text-gray-800"
+        >
+          <li><a href="#" class="hover:text-green-700">Home</a></li>
+          <li><a href="#" class="hover:text-green-700">Academics</a></li>
+          <li><a href="#" class="hover:text-green-700">Research</a></li>
+          <li><a href="#" class="hover:text-green-700">Placement</a></li>
+          <li><a href="#" class="hover:text-green-700">Events</a></li>
+          <li>
+            <a href="#" class="hover:text-green-700">Students & Alumni</a>
+          </li>
+          <li><a href="#" class="hover:text-green-700">More</a></li>
+        </ul>
+
+        <!-- Right Section: Contact Button -->
+        <a
+          href="#"
+          class="border-2 border-green-600 text-green-700 px-5 py-2 rounded-xl font-medium hover:bg-green-600 hover:text-white transition"
+        >
+          Contact Us
+        </a>
+      </nav>
+
+      <!-- Banner Section -->
+      <section class="max-w-6xl mt-5 mx-auto overflow-hidden">
+        <div class="lg:grid lg:grid-cols-2">
+          <div class="md:p-12 lg:p-16 flex flex-col justify-center">
+            <p class="text-green-600 text-xl mb-2">
+              Start your favourite course
+            </p>
+
+            <h1
+              class="**leading-[2.2]** text-4xl md:text-4xl text-gray-800 mb-6"
+            >
+              Welcome to IEM, Kolkata,
+              <br />
+              Dept. of
+              <span class="text-green-700 cse-underline">
+                Computer Science
+                <br />
+                & Engineering (CSE)
+              </span>
+            </h1>
+
+            <p class="text-lg text-gray-700 mb-8 max-w-lg">
+              Puts strong emphasis on imparting practical education by carefully
+              administering proper lab work to complement their theoretical
+              knowledge.
+            </p>
+
+            <div class="mt-4">
+              <a
+                href="#"
+                class="inline-block px-8 py-3 bg-green-600 text-white font-semibold rounded-lg shadow-md hover:bg-green-700 transition duration-300"
+              >
+                View More
+              </a>
+            </div>
+          </div>
+
+          <div class="pt-28 slider-container overflow-hidden">
+            <div id="photoTrack" class="slider-track flex">
+              <div
+                class="slide min-w-full relative min-h-[350px] lg:min-h-full"
+              >
+                <img
+                  src="./images/cse/imgi_17_2.jpg"
+                  alt="IEM Students and Faculty at an event (1)"
+                  class="w-full h-full object-cover rounded-2xl"
+                />
+              </div>
+
+              <div
+                class="slide min-w-full relative min-h-[200px] lg:min-h-full"
+              >
+                <img
+                  src="./images/cse/imgi_18_LG 4.7.jpg"
+                  alt="IEM Students and Faculty at an event (2)"
+                  class="w-full h-full object-cover rounded-2xl"
+                />
+              </div>
+
+              <div
+                class="slide min-w-full relative min-h-[200px] lg:min-h-full"
+              >
+                <img
+                  src="./images/cse/imgi_16_d-18_1.jpg"
+                  alt="IEM Students and Faculty at an event (3)"
+                  class="w-full h-full object-cover rounded-2xl"
+                />
+              </div>
+            </div>
+          </div>
+
+          <script>
+            // 1. Get Elements
+            const sliderTrack = document.querySelector(".slider-track");
+
+            // Configuration
+            let currentSlide = 0;
+            // We use querySelectorAll to get the slides so we can count them
+            const slides = document.querySelectorAll(".slide");
+            const totalSlides = slides.length; // Will be 3
+            const intervalTime = 3000; // 3000ms = 3 seconds between photo changes
+
+            // Function to move the slider instantly
+            function goToSlide(index) {
+              // 2. Calculate the next slide index
+              // The modulus (%) operator ensures the index wraps back to 0 after the last slide
+              currentSlide = index % totalSlides;
+
+              // 3. Calculate the translation offset (e.g., 0%, -100%, -200%)
+              const offset = currentSlide * 100;
+
+              // 4. Apply the transformation immediately
+              sliderTrack.style.transform = `translateX(-${offset}%)`;
+            }
+
+            // 5. Start the automatic timer
+            // This function will execute every 3 seconds
+            setInterval(() => {
+              // Move to the next slide
+              goToSlide(currentSlide + 1);
+            }, intervalTime);
+
+            // Initialize the slider to the first slide
+            goToSlide(0);
+          </script>
+        </div>
+      </section>
+    </div>
+
+    <!-- About Section -->
+    <section class="max-w-6xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+      <h2 class="text-4xl font-semibold text-gray-800 mb-8">
+        About the
+        <span class="text-green-700 department-heading-underline">
+          Department
+        </span>
+      </h2>
+
+      <div class="lg:grid lg:grid-cols-2 lg:gap-12 items-start">
+        <div class="text-lg text-gray-700 leading-relaxed mb-8 lg:mb-0">
+          <p class="mb-4">
+            The **Computer Science & Engineering Department** is one of the
+            oldest engineering departments of Institute of Engineering &
+            Management. IEM has been graded '**A**' Category by NAAC. CSE
+            Department was established in the year **1997** under the
+            affiliation of **Kalyani University** and subsequently under
+            **Maulana Abul Kalam Azad University of Technology** (erstwhile West
+            Bengal University of Technology).
+          </p>
+          <p>
+            Right from its inception, it aimed towards imparting quality
+            education with special emphasis on technical knowledge. With access
+            to the research in cutting edge technology, students from this
+            department have maintained a consistent balance between academic
+            excellence and extracurricular activities which is reflected in
+            their achievements in the technical fests, science exhibitions,
+            cultural fests, etc.
+          </p>
+        </div>
+
+        <div class="flex justify-center lg:justify-end">
+          <img
+            src="./images/cse/imgi_6_LG 3.3.jpg"
+            alt="Students attending a lecture in a classroom"
+            class="w-full max-w-lg rounded-xl shadow-lg"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Vision -->
+    <section
+      class="mx-10 px-40 bg-green-50 rounded-2xl overflow-hidden shadow-lg vision-container relative orange-accent"
+    >
+      <div class="lg:grid lg:grid-cols-2 lg:gap-8 items-center">
+        <div class="p-4 md:p-8 lg:p-0">
+          <h2 class="text-4xl font-semibold text-gray-800 mb-6">
+            Our
+            <span class="vision-heading-underline text-gray-800">Vision</span>
+          </h2>
+
+          <p class="text-lg text-gray-700 leading-relaxed max-w-lg">
+            Evolve as a leading academic unit of **excellence** emphasizing on
+            **outcome** and **innovation** based education with **international
+            reputation** and adopt itself to the **rapid advancement** in the
+            field of Computer Science & Engineering and related disciplines.
+          </p>
+        </div>
+
+        <div class="mt-8 lg:mt-0 flex justify-center lg:justify-end">
+          <img
+            src="./images/cse/imgi_8_3.jpg"
+            alt="Faculty member explaining a technical project (drone) to students"
+            class="w-full max-w-xl rounded-xl shadow-xl"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!--  Mission Section  -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+          <h2
+            class="text-3xl font-semibold text-gray-800 mission-heading-underline"
+          >
+            Our Mission
+          </h2>
+        </div>
+
+        <div
+          class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4 lg:gap-8"
+        >
+          <div
+            class="mission-card bg-green-50 p-6 rounded-xl relative flex flex-col justify-between"
+          >
+            <div
+              class="w-16 h-16 bg-white rounded-lg p-3 shadow-md mb-4 relative overflow-hidden"
+            >
+              <svg
+                class="w-full h-full text-green-600"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                ></path>
+              </svg>
+              <div
+                class="absolute top-0 left-0 w-8 h-8 rounded-full border-4 border-orange-400 border-r-transparent border-b-transparent transform -translate-x-1/2 -translate-y-1/2"
+              ></div>
+            </div>
+
+            <div>
+              <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                Empowerment
+              </h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                To educate our students so that they will reach their full
+                potential in computer science and engineering research and
+                professional practice through an in-depth understanding.
+              </p>
+            </div>
+
+            <div class="lg:hidden text-center my-4">
+              <svg
+                class="w-6 h-6 text-green-500 inline-block rotate-90"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 5l7 7m0 0l-7 7m7-7H3"
+                ></path>
+              </svg>
+            </div>
+            <div
+              class="hidden lg:block absolute right-0 top-1/2 transform translate-x-full -translate-y-1/2"
+            >
+              <svg
+                class="w-6 h-6 text-green-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 5l7 7m0 0l-7 7m7-7H3"
+                ></path>
+              </svg>
+            </div>
+          </div>
+
+          <div
+            class="mission-card bg-green-50 p-6 rounded-xl relative flex flex-col justify-between"
+          >
+            <div
+              class="w-16 h-16 bg-white rounded-lg p-3 shadow-md mb-4 relative overflow-hidden"
+            >
+              <svg
+                class="w-full h-full text-green-600"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                ></path>
+              </svg>
+              <div
+                class="absolute top-0 right-0 w-8 h-8 rounded-full border-4 border-orange-400 border-l-transparent border-b-transparent transform translate-x-1/2 -translate-y-1/2"
+              ></div>
+            </div>
+
+            <div>
+              <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                Innovation
+              </h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                To encourage the teachers to adapt to the innovative teaching
+                learning process focusing on example based teaching in line with
+                contemporary trends and feedbacks from all.
+              </p>
+            </div>
+
+            <div class="lg:hidden text-center my-4">
+              <svg
+                class="w-6 h-6 text-green-500 inline-block rotate-90"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 5l7 7m0 0l-7 7m7-7H3"
+                ></path>
+              </svg>
+            </div>
+            <div
+              class="hidden lg:block absolute right-0 top-1/2 transform translate-x-full -translate-y-1/2"
+            >
+              <svg
+                class="w-6 h-6 text-green-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 5l7 7m0 0l-7 7m7-7H3"
+                ></path>
+              </svg>
+            </div>
+          </div>
+
+          <div
+            class="mission-card bg-green-50 p-6 rounded-xl relative flex flex-col justify-between"
+          >
+            <div
+              class="w-16 h-16 bg-white rounded-lg p-3 shadow-md mb-4 relative overflow-hidden"
+            >
+              <svg
+                class="w-full h-full text-green-600"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m5.618-4.103A.996.996 0 0017.6 15L17.58 14.93a1 1 0 00-1.285-.308L14 15.93a.999.999 0 00-.734 1.134l.325 1.503a1 1 0 001.285.308l2.31-1.39A.996.996 0 0018.618 17.6V15l.395-.658a1 1 0 00.177-.87l-1.04-4.82a1 1 0 00-1.135-.733l-1.502.324a.996.996 0 00-1.134-.734L14 1.5a1 1 0 00-1.85 0L10.3 3.42a.996.996 0 00-1.134.734L7.66 2.45a1 1 0 00-1.135.733l-1.04 4.82a1 1 0 00.177.87L6.4 9.618V15a.996.996 0 00.382 1.303l2.31 1.39a1 1 0 001.285-.308l.325-1.503a.999.999 0 00-.734-1.134L9.42 14.62a1 1 0 00-1.285.308L7.58 15a.996.996 0 00.382 1.303L10 17.6V22"
+                ></path>
+              </svg>
+            </div>
+
+            <div>
+              <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                Entrepreneurship
+              </h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                To promote a culture of entrepreneurship, innovation and
+                start-ups among the students.
+              </p>
+            </div>
+
+            <div class="lg:hidden text-center my-4">
+              <svg
+                class="w-6 h-6 text-green-500 inline-block rotate-90"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 5l7 7m0 0l-7 7m7-7H3"
+                ></path>
+              </svg>
+            </div>
+            <div
+              class="hidden lg:block absolute right-0 top-1/2 transform translate-x-full -translate-y-1/2"
+            >
+              <svg
+                class="w-6 h-6 text-green-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 5l7 7m0 0l-7 7m7-7H3"
+                ></path>
+              </svg>
+            </div>
+          </div>
+
+          <div
+            class="mission-card bg-green-50 p-6 rounded-xl flex flex-col justify-between"
+          >
+            <div
+              class="w-16 h-16 bg-white rounded-lg p-3 shadow-md mb-4 relative overflow-hidden"
+            >
+              <svg
+                class="w-full h-full text-green-600"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 8c-2.485 0-4.5 2.015-4.5 4.5S9.515 17 12 17s4.5-2.015 4.5-4.5S14.485 8 12 8zm0 18a9 9 0 100-18 9 9 0 000 18z"
+                ></path>
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12h3M12 12v3"
+                ></path>
+              </svg>
+            </div>
+
+            <div>
+              <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                Responsibilize
+              </h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                To encourage the students to imbibe the concept of corporate
+                social responsibility.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer
+      class="bg-green-50 border-t border-green-100 py-10 px-10 text-gray-800"
+    >
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 items-start"
+      >
+        <!-- Left Column -->
+        <div>
+          <div class="flex items-center space-x-3 mb-4">
+            <img
+              src="./images/cse/imgi_2_logo.png"
+              alt="IEM Logo"
+              class="h-10"
+            />
+          </div>
+
+          <h3 class="text-xl font-semibold mb-2">IEM</h3>
+          <p class="text-green-700 leading-relaxed">
+            GURUKUL Building, Salt Lake Electronics Complex,<br />
+            Y-12, Street Number 18, EP Block,<br />
+            Sector V, Bidhannagar, Kolkata, West Bengal 700091
+          </p>
+
+          <div class="mt-4 space-y-2">
+            <p class="flex items-center space-x-2">
+              <i class="fa-solid fa-envelope text-green-700"></i>
+              <a href="mailto:moutushi.singh@iem.edu.in" class="hover:underline"
+                >moutushi.singh@iem.edu.in</a
+              >
+            </p>
+            <p class="flex items-center space-x-2">
+              <i class="fa-solid fa-phone text-green-700"></i>
+              <span>+91 8010700500</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Middle Column -->
+        <div>
+          <h3 class="text-xl font-semibold mb-4">Important Links</h3>
+          <ul class="space-y-2">
+            <li>
+              <a href="#" class="hover:text-green-700">IEM Official Site</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-700">IEM-E LEARNING SITE</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-700"
+                >Visit CSE Facebook - iemcse Kolkata</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-700"
+                >Visit CSE Instagram - iemcsedept</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-700"
+                >Visit CSE YouTube - IEMCSEKOLKATA</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right Column -->
+        <div>
+          <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li>
+              <a href="#" class="hover:text-green-700"
+                >Departmental Placement</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-700">Departmental Research</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-700"
+                >Departmental Projects Site</a
+              >
+            </li>
+          </ul>
+
+          <!-- Social Icons -->
+          <div class="flex space-x-5 mt-6">
+            <a
+              href="#"
+              class="text-gray-700 hover:text-green-700 text-2xl transition"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a
+              href="#"
+              class="text-gray-700 hover:text-green-700 text-2xl transition"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Copyright Section -->
+    <div class="bg-gray-900 text-center w-full py-3">
+      <p class="text-white text-sm">
+        © 2024 <span class="text-green-500 font-semibold">IEM</span> Developed
+        by
+        <span class="font-semibold">IEMA RESEARCH & DEVELOPMENT PVT. LTD</span>
+      </p>
+    </div>
+  </body>
+</html>

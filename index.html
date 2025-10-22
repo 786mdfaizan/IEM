@@ -1,0 +1,2378 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IEM Website</title>
+    <link rel="icon" type="image/png" href="./images/banner/imgi_1_logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @keyframes scroll {
+        0% {
+          transform: translateX(100%);
+        }
+        100% {
+          transform: translateX(-100%);
+        }
+      }
+      .animate-scroll {
+        display: inline-flex;
+        animation: scroll 20s linear infinite;
+      }
+      /* 👇 Pause animation on hover */
+      .animate-scroll:hover {
+        animation-play-state: paused;
+      }
+      /* Custom styles to mimic the exact colors/shapes */
+      .btn-yellow {
+        background-color: #ffc72c; /* A bright yellow */
+        color: #1a202c; /* Dark text for contrast */
+      }
+      .btn-purple {
+        background-color: #6b5b95; /* A muted indigo/purple */
+        color: white;
+      }
+      .btn-teal {
+        background-color: #20b2aa; /* A medium turquoise/teal */
+        color: white;
+      }
+      .btn-green {
+        background-color: #38a169; /* A medium forest green */
+        color: white;
+      }
+      .event-card {
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+          0 2px 4px -2px rgba(0, 0, 0, 0.06);
+        transition: transform 0.3s ease;
+      }
+      .event-card:hover {
+        transform: translateY(-2px); /* Slight lift on hover */
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100">
+    <div
+      class="bg-[#3b5998] text-white py-2 px-4 md:px-8 lg:px-40 flex flex-col md:flex-row md:justify-between items-start md:items-center space-y-1 md:space-y-0 sticky top-0 z-50"
+    >
+      <p class="flex flex-col md:flex-row md:space-x-4 text-sm">
+        <span class="flex items-center space-x-2">
+          <i class="fa-solid fa-envelope"></i>
+          <span>admissions@iem.edu.in</span>
+        </span>
+        <span class="flex items-center space-x-2">
+          <i class="fa-solid fa-phone"></i>
+          <span>8010700500 / 8069795500</span>
+        </span>
+      </p>
+
+      <div class="flex space-x-3 text-lg">
+        <a href="#" aria-label="Facebook" class="hover:text-gray-300"
+          ><i class="fa-brands fa-facebook"></i
+        ></a>
+        <a href="#" aria-label="Instagram" class="hover:text-gray-300"
+          ><i class="fa-brands fa-instagram"></i
+        ></a>
+        <a href="#" aria-label="YouTube" class="hover:text-gray-300"
+          ><i class="fa-brands fa-youtube"></i
+        ></a>
+      </div>
+    </div>
+
+    <!-- 🔹 Main Navbar -->
+    <nav class="bg-white">
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-center space-x-5 px-4 sm:px-6 lg:px-8 py-4 overflow-visible z-50 bg-white"
+      >
+        <div class="flex items-center space-x-4">
+          <a href="index.html">
+            <img
+              src="./images/banner/imgi_1_logo.png"
+              alt="IEM Logo"
+              class="h-[100px] w-[140px]"
+            />
+          </a>
+        </div>
+
+        <div class="hidden lg:flex flex-col space-y-3 space-x-2">
+          <h1 class="text-2xl uppercase">
+            Institute of Engineering & Management
+          </h1>
+
+          <ul class="flex space-x-4 items-center text-gray-800 font-medium">
+            <li><a href="index.html" class="hover:text-[#3b5998]">Home</a></li>
+
+            <li class="relative">
+              <button
+                class="flex items-center hover:text-[#3b5998] focus:outline-none"
+                onclick="document.getElementById('aboutusDropdown').classList.toggle('hidden')"
+              >
+                About Us
+                <svg
+                  class="w-4 h-4 ml-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <ul
+                id="aboutusDropdown"
+                class="absolute left-0 mt-2 hidden w-48 bg-white shadow-lg rounded-lg z-50"
+              >
+                <li>
+                  <a href="about.html" class="block px-4 py-2 hover:bg-gray-100"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="vision.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Vision & Mission</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="aboutmanagement.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >About Management</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="infrastructure.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Infrastructure</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li>
+              <a href="admission.html" class="hover:text-[#3b5998]"
+                >Admission</a
+              >
+            </li>
+            <li>
+              <a href="nirf.html" class="bg-[#007bff] text-white px-2 py-1"
+                >NIRF</a
+              >
+            </li>
+            <li class="relative">
+              <button
+                class="flex items-center hover:text-[#3b5998] focus:outline-none"
+                onclick="document.getElementById('campusDropdown').classList.toggle('hidden')"
+              >
+                Campus Life
+                <svg
+                  class="w-4 h-4 ml-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <ul
+                id="campusDropdown"
+                class="absolute left-0 mt-2 hidden w-72 bg-white shadow-lg rounded-lg z-50"
+              >
+                <li>
+                  <a
+                    href="galleries.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Galleries</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="codeofconduct.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Code of Conduxt</a
+                  >
+                </li>
+                <li>
+                  <a href="techni" class="block px-4 py-2 hover:bg-gray-100"
+                    >Techniche Magazine May Issue</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >IEM Magazine</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >IEM Newsletter</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="gymkhana.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Gymkhana</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="iem-mun.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >IEM MUN</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >IEM Report 2017-2018</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >IEM Report 2018-2019</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >IEM Event Album 2023-2024</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="relative">
+              <button
+                class="flex items-center hover:text-[#3b5998] focus:outline-none"
+                onclick="document.getElementById('deptDropdown').classList.toggle('hidden')"
+              >
+                Department
+                <svg
+                  class="w-4 h-4 ml-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <ul
+                id="deptDropdown"
+                class="absolute left-0 mt-2 hidden w-[680px] bg-white shadow-lg rounded-lg z-50"
+              >
+                <li>
+                  <a href="cse.html" class="block px-4 py-2 hover:bg-gray-100"
+                    >Computer Science & Engineering</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="cseaiml.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Computer Science & Engineering (Artificial Intelligence &
+                    Machine Learning)</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Computer Science & Business Systems</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Computer Science & Engineering (Artificial Intelligence)</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="cseiotscbt.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Computer Science & Engineering (Internate of Things and
+                    Cyber Security including Blockchain Technology)</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Computer Science & Engineering (Internate of Things)</a
+                  >
+                </li>
+                <li>
+                  <a href="it.html" class="block px-4 py-2 hover:bg-gray-100"
+                    >Information Technology</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Electronics and Communication Engineering</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Electrical Engineering</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Electrical and Electronics Engineering</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Mechanical Engineering</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Master of Business Administration</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Master in Computer Applications</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Bachelor of Business Administration</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Bachelor of Computer Applications</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Master of Science (Computer Science)</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Basic Science & Humanities</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li>
+              <a href="conference.html" class="hover:text-[#3b5998]"
+                >Conferences</a
+              >
+            </li>
+            <li><a href="#" class="hover:text-[#3b5998]">AI Tutor</a></li>
+            <li>
+              <a href="notice.html" class="hover:text-[#3b5998]">Notices</a>
+            </li>
+            <li>
+              <a href="contact.html" class="hover:text-[#3b5998]">Contact Us</a>
+            </li>
+          </ul>
+
+          <ul class="flex space-x-4 items-center text-gray-800 font-medium">
+            <li class="relative">
+              <button
+                class="flex items-center hover:text-[#3b5998] focus:outline-none"
+                onclick="document.getElementById('careersDropdown').classList.toggle('hidden')"
+              >
+                Careers
+                <svg
+                  class="w-4 h-4 ml-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <ul
+                id="careersDropdown"
+                class="absolute left-0 mt-2 hidden w-48 bg-white shadow-lg rounded-lg z-50"
+              >
+                <li>
+                  <a
+                    href="graduationoutcome.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Graduation Outcome</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="placements.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Placements</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="placementNews.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Placements News</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="relative">
+              <button
+                class="flex items-center hover:text-[#3b5998] focus:outline-none"
+                onclick="document.getElementById('newsDropdown').classList.toggle('hidden')"
+              >
+                News & Awards
+                <svg
+                  class="w-4 h-4 ml-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <ul
+                id="newsDropdown"
+                class="absolute left-0 mt-2 hidden w-48 bg-white shadow-lg rounded-lg z-50"
+              >
+                <li>
+                  <a
+                    href="newsarticles.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >News & Articles</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Awards</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="relative">
+              <button
+                class="flex items-center hover:text-[#3b5998] focus:outline-none"
+                onclick="document.getElementById('rndDropdown').classList.toggle('hidden')"
+              >
+                R&D
+                <svg
+                  class="w-4 h-4 ml-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <ul
+                id="rndDropdown"
+                class="absolute left-0 mt-2 hidden w-48 bg-white shadow-lg rounded-lg z-50"
+              >
+                <li>
+                  <a
+                    href="publications.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Publications</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="fundedprojects.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Funded Projects</a
+                  >
+                </li>
+                <li>
+                  <a href="ipr.html" class="block px-4 py-2 hover:bg-gray-100"
+                    >IPR</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="iedcprojectlist.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >IEDC Project List</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="innovation.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Innovation</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Research Guide</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="relative">
+              <button
+                class="flex items-center hover:text-[#3b5998] focus:outline-none"
+                onclick="document.getElementById('collabDropdown').classList.toggle('hidden')"
+              >
+                Collaboration
+                <svg
+                  class="w-4 h-4 ml-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <ul
+                id="collabDropdown"
+                class="absolute left-0 mt-2 hidden w-48 bg-white shadow-lg rounded-lg z-50"
+              >
+                <li>
+                  <a
+                    href="foreigntieup.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Foreign Tie-Ups</a
+                  >
+                </li>
+                <li>
+                  <a href="mou.html" class="block px-4 py-2 hover:bg-gray-100"
+                    >MOU's</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="relative">
+              <button
+                class="flex items-center hover:text-[#3b5998] focus:outline-none"
+                onclick="document.getElementById('academicsDropdown').classList.toggle('hidden')"
+              >
+                Academics
+                <svg
+                  class="w-4 h-4 ml-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <ul
+                id="academicsDropdown"
+                class="absolute left-0 mt-2 hidden w-72 bg-white shadow-lg rounded-lg z-50"
+              >
+                <li>
+                  <a
+                    href="scholarships.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Scholarships</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="results.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Results</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="higherstudiesrecord.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Higher Studies Records</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="academicerp.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Academic ERP</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="inclusivity.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Inclusivity</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="outreach.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Outreach</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="academiccalender.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Academic Calender</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="listofholidays.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >List of Holidays</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="syllabus.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Syllabus</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="teachinglearningprocess.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Teaching Learning Process</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="library.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Library</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="grievance.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Grievance Redressal Committee</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li><a href="#" class="hover:text-[#3b5998]">LMS</a></li>
+            <li><a href="#" class="hover:text-[#3b5998]">Alumni</a></li>
+            <li class="relative">
+              <button
+                class="flex items-center hover:text-[#3b5998] focus:outline-none"
+                onclick="document.getElementById('eventsDropdown').classList.toggle('hidden')"
+              >
+                Events & Activities
+                <svg
+                  class="w-4 h-4 ml-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <ul
+                id="eventsDropdown"
+                class="absolute left-0 mt-2 hidden w-72 bg-white shadow-lg rounded-lg z-50"
+              >
+                <li>
+                  <a
+                    href="conference.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Conference</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Seminars & Workshops</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Faculty Development Programs</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >CSR activity</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Professional Society</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="sports.html"
+                    class="block px-4 py-2 hover:bg-gray-100"
+                    >Sports</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Academic visits & interactions</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >Event Reports</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li>
+              <a href="#" class="bg-[#007bff] text-white px-2 py-1"
+                >MBA 2026-28</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:hidden flex items-center h-full">
+          <button
+            id="mobile-menu-button"
+            type="button"
+            class="p-2 rounded-md text-gray-800 hover:text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            onclick="document.getElementById('mobile-menu-panel').classList.toggle('hidden')"
+          >
+            <svg
+              class="block h-6 w-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="hidden lg:hidden p-4 space-y-1 bg-gray-50 border-t border-gray-200"
+        id="mobile-menu-panel"
+      >
+        <a
+          href="index.html"
+          class="block px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200"
+          >Home</a
+        >
+        <a
+          href="admission.html"
+          class="block px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200"
+          >Admission</a
+        >
+        <a
+          href="nirf.html"
+          class="block px-3 py-2 text-base font-bold text-white bg-blue-600 rounded-md hover:bg-blue-700"
+          >NIRF</a
+        >
+        <a
+          href="notice.html"
+          class="block px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200"
+          >Notices</a
+        >
+        <a
+          href="conference.html"
+          class="block px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200"
+          >Conferences</a
+        >
+        <a
+          href="#"
+          class="block px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200"
+          >AI Tutor</a
+        >
+        <a
+          href="#"
+          class="block px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200"
+          >LMS</a
+        >
+        <a
+          href="#"
+          class="block px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200"
+          >Alumni</a
+        >
+        <a
+          href="contact.html"
+          class="block px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200"
+          >Contact Us</a
+        >
+
+        <details class="group">
+          <summary
+            class="flex justify-between items-center px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200 cursor-pointer"
+          >
+            About Us
+            <svg
+              class="w-4 h-4 ml-1 transform group-open:rotate-180 transition"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </summary>
+          <div
+            class="pl-6 pt-1 space-y-1 bg-white border-t border-gray-100 rounded-b-md"
+          >
+            <a
+              href="about.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >About Us</a
+            >
+            <a
+              href="vision.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Vision & Mission</a
+            >
+            <a
+              href="aboutmanagement.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >About Management</a
+            >
+            <a
+              href="infrastructure.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Infrastructure</a
+            >
+          </div>
+        </details>
+
+        <details class="group">
+          <summary
+            class="flex justify-between items-center px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200 cursor-pointer"
+          >
+            Department
+            <svg
+              class="w-4 h-4 ml-1 transform group-open:rotate-180 transition"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </summary>
+          <div
+            class="pl-6 pt-1 space-y-1 bg-white border-t border-gray-100 rounded-b-md"
+          >
+            <a
+              href="cse.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Computer Science & Engineering</a
+            >
+            <a
+              href="cseiotscbt.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >CSE (IoT, Cyber Security...)</a
+            >
+            <a
+              href="it.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Information Technology</a
+            >
+            <a
+              href="#"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Master/Bachelor of Management (MBA/BBA)</a
+            >
+            <a
+              href="#"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >All Other Departments...</a
+            >
+          </div>
+        </details>
+
+        <details class="group">
+          <summary
+            class="flex justify-between items-center px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200 cursor-pointer"
+          >
+            Campus Life
+            <svg
+              class="w-4 h-4 ml-1 transform group-open:rotate-180 transition"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </summary>
+          <div
+            class="pl-6 pt-1 space-y-1 bg-white border-t border-gray-100 rounded-b-md"
+          >
+            <a
+              href="galleries.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Galleries</a
+            >
+            <a
+              href="gymkhana.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Gymkhana / Sports</a
+            >
+            <a
+              href="codeofconduct.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Code of Conduct</a
+            >
+            <a
+              href="iem-mun.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >IEM MUN</a
+            >
+            <a
+              href="techni"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Magazines & Newsletters</a
+            >
+          </div>
+        </details>
+
+        <details class="group">
+          <summary
+            class="flex justify-between items-center px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200 cursor-pointer"
+          >
+            Careers & News
+            <svg
+              class="w-4 h-4 ml-1 transform group-open:rotate-180 transition"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </summary>
+          <div
+            class="pl-6 pt-1 space-y-1 bg-white border-t border-gray-100 rounded-b-md"
+          >
+            <a
+              href="placements.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Placements & News</a
+            >
+            <a
+              href="graduationoutcome.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Graduation Outcome</a
+            >
+            <a
+              href="newsarticles.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >News & Articles</a
+            >
+            <a
+              href="#"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Awards</a
+            >
+          </div>
+        </details>
+
+        <details class="group">
+          <summary
+            class="flex justify-between items-center px-3 py-2 text-base font-medium text-gray-800 rounded-md hover:bg-gray-200 cursor-pointer"
+          >
+            Academics & Research Resources
+            <svg
+              class="w-4 h-4 ml-1 transform group-open:rotate-180 transition"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </summary>
+          <div
+            class="pl-6 pt-1 space-y-1 bg-white border-t border-gray-100 rounded-b-md"
+          >
+            <h4 class="px-3 py-1 text-xs font-bold text-blue-600">ACADEMICS</h4>
+            <a
+              href="results.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Results / Syllabus / Calender</a
+            >
+            <a
+              href="scholarships.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Scholarships / Higher Studies</a
+            >
+            <a
+              href="grievance.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Grievance Redressal</a
+            >
+
+            <h4 class="px-3 py-1 text-xs font-bold text-blue-600 mt-2">
+              R&D & COLLABORATION
+            </h4>
+            <a
+              href="publications.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Publications / IPR / Innovation</a
+            >
+            <a
+              href="foreigntieup.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Foreign Tie-Ups / MOU's</a
+            >
+            <a
+              href="fundedprojects.html"
+              class="block px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+              >Funded Projects</a
+            >
+          </div>
+        </details>
+
+        <a
+          href="#"
+          class="block px-3 py-2 text-base font-bold text-white bg-blue-600 rounded-md hover:bg-blue-700 text-center mt-2"
+          >MBA 2026-28</a
+        >
+      </div>
+    </nav>
+
+    <!-- Running Ad Section -->
+    <div class="w-full bg-[#3b5998] text-white overflow-hidden py-2">
+      <div class="flex whitespace-nowrap animate-scroll">
+        <span class="px-6 font-semibold">
+          IEMJEE (B.Tech) 2025 - Applications Open
+          <a
+            href="#"
+            class="bg-yellow-400 text-black font-bold px-2 py-1 rounded ml-2"
+            >Apply</a
+          >
+        </span>
+        <span class="px-6 font-semibold">
+          IEMCET (Non B.Tech) 2025 - Applications Open
+          <a
+            href="#"
+            class="bg-yellow-400 text-black font-bold px-2 py-1 rounded ml-2"
+            >Apply</a
+          >
+        </span>
+        <span class="px-6 font-semibold">
+          Admissions Enquiry - Applications Open
+          <a
+            href="#"
+            class="bg-yellow-400 text-black font-bold px-2 py-1 rounded ml-2"
+            >Apply</a
+          >
+        </span>
+      </div>
+    </div>
+
+    <div class="relative w-full h-[400px] overflow-hidden">
+      <!-- Slides -->
+      <div class="fade-slider relative w-full h-full">
+        <!-- Slide 1 -->
+        <div
+          class="slide absolute inset-0 opacity-100 transition-opacity duration-1000"
+        >
+          <img
+            src="./images/banner/imgi_2_Photo-with-Title1-e1595271854487.jpg"
+            class="w-full h-full"
+          />
+          <div
+            class="absolute bottom-6 text-xl left-1/2 transform -translate-x-1/2 bg-black/60 text-white px-6 py-3 rounded"
+          >
+            Nobel Laureate Dr Robert Huber is being received by Prof Dr Satyajit
+            Chakrabarti
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div
+          class="slide absolute inset-0 opacity-0 transition-opacity duration-1000"
+        >
+          <img src="./images/banner/imgi_3_img3.jpg" class="w-full h-full" />
+          <div
+            class="absolute bottom-6 text-xl left-1/2 transform -translate-x-1/2 bg-black/60 text-white px-6 py-3 rounded"
+          >
+            Sri Shekhar Dutt, Governor of Chhattisgarh
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div
+          class="slide absolute inset-0 opacity-0 transition-opacity duration-1000"
+        >
+          <img src="./images/banner/imgi_4_img2.jpg" class="w-full h-full" />
+          <div
+            class="absolute bottom-6 text-xl left-1/2 transform -translate-x-1/2 bg-black/60 text-white px-6 py-3 rounded"
+          >
+            Sri Shekhar Dutt, Governor of Chhattisgarh with Students
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div
+          class="slide absolute inset-0 opacity-0 transition-opacity duration-1000"
+        >
+          <img src="./images/banner/imgi_5_img1.jpg" class="w-full h-full" />
+          <div
+            class="absolute bottom-6 text-xl left-1/2 transform -translate-x-1/2 bg-black/60 text-white px-6 py-3 rounded"
+          >
+            Prof. Satyajit Chakrabarti at IEMCON-2013
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Buttons -->
+      <button
+        id="prev"
+        class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-black/50 text-white px-3 py-2 rounded-full"
+      >
+        ❮
+      </button>
+      <button
+        id="next"
+        class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-black/50 text-white px-3 py-2 rounded-full"
+      >
+        ❯
+      </button>
+    </div>
+
+    <script>
+      const slides = document.querySelectorAll(".fade-slider .slide");
+      let index = 0;
+
+      function showSlide(i) {
+        slides.forEach((slide, idx) => {
+          slide.style.opacity = idx === i ? "1" : "0";
+          slide.style.zIndex = idx === i ? "1" : "0";
+        });
+      }
+
+      document.getElementById("next").addEventListener("click", () => {
+        index = (index + 1) % slides.length;
+        showSlide(index);
+      });
+
+      document.getElementById("prev").addEventListener("click", () => {
+        index = (index - 1 + slides.length) % slides.length;
+        showSlide(index);
+      });
+
+      // Auto fade
+      setInterval(() => {
+        index = (index + 1) % slides.length;
+        showSlide(index);
+      }, 5000);
+    </script>
+
+    <div
+      class="flex flex-col md:flex-row justify-center items-center p-8 space-y-4 md:space-y-0 md:space-x-10"
+    >
+      <button
+        class="btn-yellow text-lg rounded-md shadow-lg hover:shadow-xl transition duration-300 w-60 h-15 p-2 text-center flex flex-col justify-center items-center"
+      >
+        <span>Apply for IEMJEE/JEEMCET</span>
+        <span class="text-sm mt-1">2025</span>
+      </button>
+
+      <a
+        class="btn-purple text-lg font-semibold rounded-md shadow-lg hover:shadow-xl transition duration-300 w-60 h-15 p-2 flex justify-center items-center"
+        href="admission.html"
+      >
+        Admissions
+      </a>
+
+      <a
+        class="btn-teal text-lg font-semibold rounded-md shadow-lg hover:shadow-xl transition duration-300 w-60 h-15 p-2 flex justify-center items-center"
+        href="naac.html"
+      >
+        NAAC
+      </a>
+
+      <a
+        class="btn-green text-lg font-semibold rounded-md shadow-lg hover:shadow-xl transition duration-300 w-60 h-15 p-2 flex justify-center items-center"
+        href="placements.html"
+      >
+        Placement Record
+      </a>
+    </div>
+
+    <div class="max-w-6xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-10">
+        <div class="lg:col-span-2">
+          <h2 class="text-3xl font-bold mb-6 text-gray-900">News</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4">
+            <div
+              class="flex flex-col border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300"
+            >
+              <img
+                src="./images/banner/imgi_6_WhatsApp-Image-2025-04-27-at-1.12.44-PM-150x150.jpg"
+                alt="News event 1"
+                class="w-full h-32 object-cover"
+              />
+              <div class="p-4 flex flex-col justify-between flex-grow">
+                <p class="text-gray-800 text-sm mb-3">
+                  We were thrilled to announce the successful conclusion...
+                </p>
+                <a
+                  href="#"
+                  class="text-blue-600 hover:underline text-sm font-medium self-start"
+                  >Read More</a
+                >
+              </div>
+            </div>
+
+            <div
+              class="flex flex-col border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300"
+            >
+              <img
+                src="./images/banner/imgi_7_WhatsApp-Image-2025-03-13-at-4.01.51-PM-150x150.jpg"
+                alt="News event 2"
+                class="w-full h-32 object-cover"
+              />
+              <div class="p-4 flex flex-col justify-between flex-grow">
+                <p class="text-gray-800 text-sm mb-3">
+                  The 12th Regional 3R and Circular Economy Forum in Asia...
+                </p>
+                <a
+                  href="#"
+                  class="text-blue-600 hover:underline text-sm font-medium self-start"
+                  >Read More</a
+                >
+              </div>
+            </div>
+
+            <div
+              class="flex flex-col border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300"
+            >
+              <img
+                src="./images/banner/imgi_8_WhatsApp-Image-2025-03-12-at-8.41.37-PM-1-150x150.jpg"
+                alt="News event 3"
+                class="w-full h-32 object-cover"
+              />
+              <div class="p-4 flex flex-col justify-between flex-grow">
+                <p class="text-gray-800 text-sm mb-3">
+                  On 25th March 2012, the Economics Club of IEM BBA, ECON...
+                </p>
+                <a
+                  href="#"
+                  class="text-blue-600 hover:underline text-sm font-medium self-start"
+                  >Read More</a
+                >
+              </div>
+            </div>
+
+            <div
+              class="flex flex-col border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300"
+            >
+              <img
+                src="./images/banner/imgi_9_WhatsApp-Image-2025-03-12-at-10.12.18-AM-150x150.jpg"
+                alt="News event 4"
+                class="w-full h-32 object-cover"
+              />
+              <div class="p-4 flex flex-col justify-between flex-grow">
+                <p class="text-gray-800 text-sm mb-3">
+                  Basanta Utsav 2025 – A Celebration of Colors & Cult...
+                </p>
+                <a
+                  href="#"
+                  class="text-blue-600 hover:underline text-sm font-medium self-start"
+                  >Read More</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 text-left">
+            <a
+              href="universitydailynews.html"
+              class="text-blue-700 hover:underline font-medium text-lg"
+              >View All</a
+            >
+          </div>
+        </div>
+
+        <div class="lg:col-span-1">
+          <h2 class="text-3xl font-bold mb-6 text-gray-900">News Bulletin</h2>
+
+          <ul class="space-y-4">
+            <li class="flex items-start">
+              <span class="text-gray-500 mr-2">•</span>
+              <a
+                href="#"
+                class="text-gray-800 hover:text-blue-700 hover:underline text-base leading-relaxed"
+              >
+                Press Release regarding 1st and 3rd rank of IEM-UEM...
+              </a>
+            </li>
+            <li class="flex items-start">
+              <span class="text-gray-500 mr-2">•</span>
+              <a
+                href="#"
+                class="text-gray-800 hover:text-blue-700 hover:underline text-base leading-relaxed"
+              >
+                IEM's Business School is now a member of the...
+              </a>
+            </li>
+            <li class="flex items-start">
+              <span class="text-gray-500 mr-2">•</span>
+              <a
+                href="#"
+                class="text-gray-800 hover:text-blue-700 hover:underline text-base leading-relaxed"
+              >
+                A group of 5 Computer Science Engineers, all hailing...
+              </a>
+            </li>
+            <li class="flex items-start">
+              <span class="text-gray-500 mr-2">•</span>
+              <a
+                href="#"
+                class="text-gray-800 hover:text-blue-700 hover:underline text-base leading-relaxed"
+              >
+                Press Releases regarding IEM-UEM group being the first in...
+              </a>
+            </li>
+            <li class="flex items-start">
+              <span class="text-gray-500 mr-2">•</span>
+              <a
+                href="#"
+                class="text-gray-800 hover:text-blue-700 hover:underline text-base leading-relaxed"
+              >
+                UNIQUENESS of IEM-UEM group
+              </a>
+            </li>
+          </ul>
+
+          <div class="mt-8 text-left">
+            <a
+              href="bulletinboard.html"
+              class="text-blue-700 hover:underline font-medium text-lg"
+              >View All</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 ">
+      <h2 class="text-3xl md:text-3xl font-sans font-bold text-center mb-12">Institute of Engineering & Management, Kolkata, West Bengal</h2>
+
+      <h1 class="text-3xl md:text-3xl font-sans font-bold text-center mb-12">About Institute of Engineering & Management Trust</h1>
+      <p class="text-justify">
+        The IEM group is an acclaimed educational group amongst the
+        industry-centred academic training organisations of today. IEM has set
+        sublime standards in addressing the technical and managerial resource
+        shortage in the new era of dynamic globalisation. The IEM group has
+        risen to fame for its strong foundation in teaching and R&D in
+        multifaceted areas. It aims to serve the future generation as well as
+        the Nation through its commitment towards self sufficiency and
+        unmatchable excellence. IEM is one of the top-ranked engineering
+        colleges in Kolkata and Eastern India which provides the best
+        engineering course with 100% job assistance. Contact today to know the
+        course details of computer science engineering, mechanical engineering,
+        electrical and electronics engineering, electronics and communication
+        engineering.
+      </p>
+
+      <img src="./images/banner/imgi_10_ARIIA.png" alt="" />
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="bg-white rounded shadow p-6 mb-5">
+        <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+          <!-- <i class="fa-solid fa-globe text-2xl text-gray-700 mr-2"></i> -->
+          <h3 class="text-xl font-bold text-gray-800">Why IEM ?</h3>
+        </div>
+        <ol class="pl-5 text-gray-700 space-y-2 text-sm md:text-base">
+          <li>
+            1. IEM Kolkata can proudly state that every year students of the
+            institute perform brilliantly in the semester examination and
+            several students are declared as University toppers.
+          </li>
+          <li>
+            2. All eligible departments are NBA accredited(CSE,IT,ECE,MBA,EE).
+          </li>
+          <li>
+            3. Approximately 100% placement of engineering and management
+            students. Many of them grab multiple job offers.
+          </li>
+        </ol>
+      </div>
+
+      <div class="bg-white rounded shadow p-6 mb-5">
+        <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+          <!-- <i class="fa-solid fa-globe text-2xl text-gray-700 mr-2"></i> -->
+          <h3 class="text-xl font-bold text-gray-800">Achievements</h3>
+        </div>
+        <ul class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base">
+          <li>
+            IEM has been ranked ‘A’ Category by NAAC (National Assessment and
+            Accreditation Council)
+          </li>
+          <li>IEM has won the title of the “Jewel of the East” by Telegraph</li>
+          <li>
+            IEM has ranked the 3rd best engineering college in West Bengal after
+            IIT Kharagpur and NIT Durgapur by NIRF (National Institutional
+            Ranking Framework), Ministry of HRD, Govt of India, and 79th all
+            across India, where all IITs, NITs
+          </li>
+        </ul>
+        <img
+          class="w-full mt-5 mb-5"
+          src="./images/banner/imgi_11_WhatsApp-Image-2024-05-02-at-18.15.52-1-1024x724.jpg"
+          alt=""
+        />
+        <ul class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base">
+          <li>
+            University of Engineering & Management (UEM), Jaipur is one out of
+            the 200 mentor colleges of the country designated by AICTE, Ministry
+            of Education, Govt of India.
+          </li>
+          <li>
+            UEM, Jaipur is ranked in the top position (1st) in North India in
+            2023, under Institution’s Innovation Council by Ministry of
+            Education, Govt. of India.
+          </li>
+          <li>
+            University of Engineering & Management, Jaipur is the topmost ranked
+            University of Rajasthan for six consecutive sessions by NPTEL
+            examination initiative of the Ministry of HRD, Govt. of India.
+          </li>
+        </ul>
+      </div>
+
+      <div class="grid gap-8 md:grid-cols-2">
+        <!-- Placements -->
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-globe text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">Placements</h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>
+              Placement legacy of 30 years – all eligible students of all pass
+              out batches got 1 to 2 job offers on average
+            </li>
+            <li>
+              Placement of IEM group continues till the last student is offered
+              a job
+            </li>
+            <li>
+              In 2021 , 3 students got 6 job offers, 10 students got 5 job
+              offers, 63 students got 4 job offers, 152 students got 3 job
+              offers, 290 students got 2 job offers and 463 students got at
+              least 1 job offer.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Internships -->
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-signal text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">Internships</h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>
+              All students undergo at least 3 internships during his/her course
+              duration
+            </li>
+            <li>
+              Few companies – NTPC Ltd., WBSETCL, N.F. Railway, Damodar Valley
+              Corporation, Metal & Steel Factory Ishapore and so on.
+            </li>
+            <li>
+              Internship opportunities in all top reputed companies of the
+              country and abroad
+            </li>
+          </ul>
+        </div>
+
+        <!-- Laboratories -->
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-flask text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">Laboratories</h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>Each department has their own Laboratories.</li>
+            <li>
+              An innovation research center, named the IEDC Innovation
+              Laboratory.
+            </li>
+            <li>Special Research laboratories named (AI+ML) Lab, etc.</li>
+          </ul>
+        </div>
+
+        <!-- Digital Library -->
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-book text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">
+              24x7x365 Digital Library
+            </h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>Open 24 hrs x 365 days in a year</li>
+            <li>4306 titles</li>
+            <li>Journals: 20235 e-journals (National/International)</li>
+            <li>IEEE 169 online society – sponsored journals, transactions</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-book text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">
+              24x7x365 Digital Library
+            </h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>Open 24 hrs x 365 days in a year</li>
+            <li>4306 titles</li>
+            <li>Journals: 20235 e-journals (National/International)</li>
+            <li>IEEE 169 online society – sponsored journals, transactions</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-book text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">
+              24x7x365 Digital Library
+            </h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>Open 24 hrs x 365 days in a year</li>
+            <li>4306 titles</li>
+            <li>Journals: 20235 e-journals (National/International)</li>
+            <li>IEEE 169 online society – sponsored journals, transactions</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-book text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">
+              24x7x365 Digital Library
+            </h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>Open 24 hrs x 365 days in a year</li>
+            <li>4306 titles</li>
+            <li>Journals: 20235 e-journals (National/International)</li>
+            <li>IEEE 169 online society – sponsored journals, transactions</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-book text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">
+              24x7x365 Digital Library
+            </h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>Open 24 hrs x 365 days in a year</li>
+            <li>4306 titles</li>
+            <li>Journals: 20235 e-journals (National/International)</li>
+            <li>IEEE 169 online society – sponsored journals, transactions</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-book text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">
+              24x7x365 Digital Library
+            </h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>Open 24 hrs x 365 days in a year</li>
+            <li>4306 titles</li>
+            <li>Journals: 20235 e-journals (National/International)</li>
+            <li>IEEE 169 online society – sponsored journals, transactions</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-book text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">
+              24x7x365 Digital Library
+            </h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>Open 24 hrs x 365 days in a year</li>
+            <li>4306 titles</li>
+            <li>Journals: 20235 e-journals (National/International)</li>
+            <li>IEEE 169 online society – sponsored journals, transactions</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-book text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">
+              24x7x365 Digital Library
+            </h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>Open 24 hrs x 365 days in a year</li>
+            <li>4306 titles</li>
+            <li>Journals: 20235 e-journals (National/International)</li>
+            <li>IEEE 169 online society – sponsored journals, transactions</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded shadow p-6">
+          <div class="bg-gray-100 flex items-center justify-center py-3 mb-4">
+            <i class="fa-solid fa-book text-2xl text-gray-700 mr-2"></i>
+            <h3 class="text-xl font-bold text-gray-800">
+              24x7x365 Digital Library
+            </h3>
+          </div>
+          <ul
+            class="list-disc pl-5 text-gray-700 space-y-2 text-sm md:text-base"
+          >
+            <li>Open 24 hrs x 365 days in a year</li>
+            <li>4306 titles</li>
+            <li>Journals: 20235 e-journals (National/International)</li>
+            <li>IEEE 169 online society – sponsored journals, transactions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Awars section -->
+
+    <div class="bg-[#2f5597] flex items-center justify-center py-10">
+      <div class="w-full max-w-7xl text-center px-4">
+        <!-- Title -->
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-10">
+          Awards and Achievements
+        </h2>
+
+        <!-- Grid Section -->
+        <div class="grid gap-6 md:grid-cols-3">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-md shadow-md p-6 font-semibold text-gray-800"
+          >
+            Placement Achievement: Uttiyo Hari Selected as PO/MT in Central Bank
+            of India
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-md shadow-md p-6 font-semibold text-gray-800"
+          >
+            IEM Ashram League 2K25: A Celebration of Talent and Triumph
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-md shadow-md p-6 font-semibold text-gray-800"
+          >
+            Raushan Patel Shines with 1st Place in 400m Hurdles at PARAKRAM
+            2025!
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="bg-white rounded-md shadow-md p-6 font-semibold text-gray-800"
+          >
+            IEM Badminton Team Triumphs at IIT (ISM) Dhanbad Parakram 2025!
+          </div>
+
+          <!-- Card 5 -->
+          <div
+            class="bg-white rounded-md shadow-md p-6 font-semibold text-gray-800"
+          >
+            Aheli Majumdar Wins I2OR International Young Woman Achiever Award
+            2025
+          </div>
+
+          <!-- Card 6 -->
+          <div
+            class="bg-white rounded-md shadow-md p-6 font-semibold text-gray-800"
+          >
+            IEM-UEM Group’s grand convocation
+          </div>
+        </div>
+
+        <!-- View All -->
+        <div class="mt-8">
+          <a href="#" class="text-white font-semibold hover:underline"
+            >View All</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Rankings Section -->
+    <section class="max-w-7xl mx-auto px-4 py-10">
+      <h2 class="text-4xl font-bold text-center mb-10">Rankings</h2>
+
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Card 1 -->
+        <div
+          class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-lg transition"
+        >
+          <h3 class="text-[#006699] text-xl font-semibold mb-3">
+            BBA 2nd Ranking of IEM BBA in West Bengal
+          </h3>
+          <p class="text-gray-600 font-medium">GHRDC</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-lg transition"
+        >
+          <h3 class="text-green-700 text-xl font-semibold mb-3">
+            BBA 2nd Ranking of IEM BBA in East and Central Region
+          </h3>
+          <p class="text-gray-600 font-medium">GHRDC</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-lg transition"
+        >
+          <h3 class="text-[#006699] text-xl font-semibold mb-3">
+            BBA College of Eminence 7th Ranking of IEM BBA in India
+          </h3>
+          <p class="text-gray-600 font-medium">GHRDC</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div
+          class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-lg transition"
+        >
+          <h3 class="text-green-700 text-xl font-semibold mb-3">
+            Top private B School among Kolkata & East Zone
+          </h3>
+          <p class="text-gray-600 text-sm mb-3">
+            IEM group again bagged the top position in the best private B
+            Schools in Kolkata and also ranked 5th among East Zone ranked by
+            OUTLOOK.
+          </p>
+          <p class="text-gray-700 font-medium">Outlook, 2024</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div
+          class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-lg transition"
+        >
+          <h3 class="text-red-600 text-xl font-semibold mb-3">
+            IEM ranked 32 across India as Top Private B School
+          </h3>
+          <p class="text-gray-700 font-medium">Outlook, 2024</p>
+        </div>
+
+        <!-- Card 6 -->
+        <div
+          class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-lg transition"
+        >
+          <h3 class="text-[#006699] text-xl font-semibold mb-3">
+            IEM ranked 14 as Best Private University – constituent College
+            across India
+          </h3>
+          <p class="text-gray-700 font-medium">Outlook, 2024</p>
+        </div>
+
+        <!-- Card 7 -->
+        <div
+          class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-lg transition"
+        >
+          <h3 class="text-green-700 text-xl font-semibold mb-3">
+            Champion East
+          </h3>
+          <p class="text-gray-600 text-sm">
+            – NEN (National Entrepreneurship Network) E-Week Champion for
+            Eastern India.
+          </p>
+        </div>
+
+        <!-- Card 8 -->
+        <div
+          class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-lg transition"
+        >
+          <h3 class="text-green-700 text-xl font-semibold mb-3">
+            Rated Silver A+++ Business School
+          </h3>
+          <p class="text-gray-600 text-sm">By Chronicle, 2024</p>
+        </div>
+
+        <!-- Card 9 -->
+        <div
+          class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-lg transition"
+        >
+          <h3 class="text-[#006699] text-xl font-semibold mb-3">
+            3rd amongst all Government & Private Institutes in India
+          </h3>
+          <p class="text-gray-700 font-medium">Times, 2024</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <div class="max-w-6xl mx-auto">
+      <h1 class="text-3xl md:text-4xl font-sans font-bold text-center mb-12">
+        Upcoming Events
+      </h1>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div
+          class="event-card bg-white rounded-lg overflow-hidden border border-gray-200"
+        >
+          <div class="bg-gray-100 h-64 border-b border-gray-200"></div>
+
+          <div class="p-6 text-center">
+            <h2 class="text-xl font-bold text-gray-800 mb-2">SYTRON 2025</h2>
+            <p class="text-sm text-gray-600 mb-4">
+              Electronics and Communication Engineering Department of IEM in
+              collaboration with IEM IEEE Student &...
+              <a
+                href="#"
+                class="text-blue-600 font-semibold hover:text-blue-800"
+                >Read More</a
+              >
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="event-card bg-white rounded-lg overflow-hidden border border-gray-200"
+        >
+          <div class="bg-gray-100 h-64 border-b border-gray-200"></div>
+
+          <div class="p-6 text-center">
+            <h2 class="text-xl font-bold text-gray-800 mb-2 leading-tight">
+              Faculty Development Program (FDP) on "Future of Grid Operations:
+              Real-Time Insights Through Smart Meters and WAMS"
+            </h2>
+            <p class="text-sm text-gray-600 mb-4">
+              The Department of Electrical and Electronics Engineering, IEM
+              Kolkata, in associat...
+              <a
+                href="#"
+                class="text-blue-600 font-semibold hover:text-blue-800"
+                >Read More</a
+              >
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="event-card bg-white rounded-lg overflow-hidden border border-gray-200"
+        >
+          <div class="bg-gray-100 h-64 border-b border-gray-200"></div>
+
+          <div class="p-6 text-center">
+            <h2 class="text-xl font-bold text-gray-800 mb-2">SYTRON 2025</h2>
+            <p class="text-sm text-gray-600 mb-4">
+              Electronics and Communication Engineering Department of IEM in
+              collaboration with IEM IEEE Student &...
+              <a
+                href="#"
+                class="text-blue-600 font-semibold hover:text-blue-800"
+                >Read More</a
+              >
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="event-card bg-white rounded-lg overflow-hidden border border-gray-200"
+        >
+          <div class="bg-gray-100 h-64 border-b border-gray-200"></div>
+
+          <div class="p-6 text-center">
+            <h2 class="text-xl font-bold text-gray-800 mb-2">SYTRON 2025</h2>
+            <p class="text-sm text-gray-600 mb-4">
+              Electronics and Communication Engineering Department of IEM in
+              collaboration with IEM IEEE Student &...
+              <a
+                href="#"
+                class="text-blue-600 font-semibold hover:text-blue-800"
+                >Read More</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-gray-100 py-10">
+      <div class="w-full max-w-6xl mx-auto text-center">
+        <h2 class="text-2xl font-bold mb-6">Top Recruiters</h2>
+
+        <!-- Slider Container -->
+        <div class="overflow-hidden relative">
+          <div class="slider-track">
+            <!-- Logos (duplicate set for infinite effect) -->
+            <div class="flex space-x-6 px-2">
+              <img
+                src="./images/banner/imgi_13_fusioncharts-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_14_image71-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_15_sap-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_16_image68-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_17_kloneworld-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_18_image64-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_19_adobe-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+            </div>
+
+            <!-- Duplicate logos for infinite effect -->
+            <div class="flex space-x-6 px-2">
+              <img
+                src="./images/banner/imgi_13_fusioncharts-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_14_image71-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_15_sap-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_16_image68-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_17_kloneworld-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_18_image64-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+              <img
+                src="./images/banner/imgi_19_adobe-150x150.png"
+                class="w-32 h-32 object-contain bg-white shadow-md rounded-md p-4"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <style>
+      /* Animation for infinite sliding */
+      @keyframes slide {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .slider-track {
+        display: flex;
+        width: calc(200%); /* duplicate content for infinite loop */
+        animation: slide 20s linear infinite;
+      }
+    </style>
+
+    <!-- Students Say -->
+
+    <div class="max-w-6xl mx-auto p-4 sm:p-6 lg:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+        <div class="lg:col-span-2">
+          <h2 class="text-2xl font-semibold mb-4">What our Students Say</h2>
+
+          <div class="relative">
+            <div id="testimonial-slider" class="overflow-hidden">
+              <div class="flex transition-transform duration-500 ease-in-out">
+                <div
+                  class="flex flex-col border border-gray-300 flex-shrink-0 w-full"
+                >
+                  <img
+                    src="./images/banner/imgi_23_IMG_0045-150x150.jpg"
+                    alt="Student Praside Biswas"
+                    class="w-full h-auto mb-2"
+                  />
+                  <p class="font-medium text-center mt-2 px-4">
+                    Praside Biswas, 1st Year Medical
+                  </p>
+                  <p class="text-center p-4 text-gray-700 mt-1">
+                    “A premier university with separate hostel facility for boys
+                    & girls. Hygienic meals 3 times a day. Highly qualified
+                    faculties who are willing to help at any time of need.
+                    Spacious library with more than 9000 books.”
+                  </p>
+                </div>
+
+                <div
+                  class="flex flex-col border border-gray-300 p-4 flex-shrink-0 w-full"
+                >
+                  <img
+                    src="./images/banner/placeholder-student-2.jpg"
+                    alt="Another Student"
+                    class="w-full h-auto mb-2"
+                  />
+                  <p class="font-medium mt-2">
+                    Priya Sharma, 4th Year Engineering
+                  </p>
+                  <p class="text-gray-700 mt-1">
+                    “The curriculum is up-to-date and challenging, and the
+                    laboratory facilities are state-of-the-art. I highly
+                    recommend this university for its excellent placement record
+                    and supportive staff.”
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <button
+              id="prev-button"
+              aria-label="Previous Testimonial"
+              class="absolute top-1/2 -left-3 transform -translate-y-1/2 bg-gray-800 text-white p-2 rounded-full opacity-70 hover:opacity-100 transition"
+            >
+              &lt;
+            </button>
+            <button
+              id="next-button"
+              aria-label="Next Testimonial"
+              class="absolute top-1/2 -right-3 transform -translate-y-1/2 bg-gray-800 text-white p-2 rounded-full opacity-70 hover:opacity-100 transition"
+            >
+              &gt;
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h2 class="text-2xl font-semibold mb-4">Press Releases</h2>
+          <ul class="space-y-6">
+            <li>
+              <a href="#" class="text-lg text-blue-700 hover:underline">
+                Press Release regarding 1st and 3rd rank of IEM-UEM in West
+                Bengal Private Engineering College Rankings by Times of India
+              </a>
+              <p class="text-sm text-gray-500">| 2020-08-09 19:34:53</p>
+            </li>
+
+            <li>
+              <a href="#" class="text-lg text-blue-700 hover:underline">
+                Press Release in Ananda Bazar Patrika regarding the very First
+                Indian app by the students for the students
+              </a>
+              <p class="text-sm text-gray-500">| 2020-07-10 16:30:44</p>
+            </li>
+
+            <li>
+              <a href="#" class="text-lg text-blue-700 hover:underline">
+                Enginious under the banner of IEI-IEM Electrical & Mechanical
+                students' chapter has been published in IEI newsletter
+              </a>
+              <p class="text-sm text-gray-500">| 2020-07-08 13:52:18</p>
+            </li>
+
+            <li>
+              <a href="#" class="text-lg text-blue-700 hover:underline">
+                Press Release in t2 regarding IEM PET SOCIETY
+              </a>
+              <p class="text-sm text-gray-500">| admin | 2020-07-07 16:22:48</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#3b5998] text-white py-12">
+      <div
+        class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-5 gap-10"
+      >
+        <!-- Our Campuses -->
+        <div>
+          <h2 class="font-bold text-lg mb-4">Our Campuses</h2>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:underline">UEM Kolkata</a></li>
+            <li><a href="#" class="hover:underline">UEM Jaipur</a></li>
+            <li><a href="#" class="hover:underline">IEM Gurukul Campus</a></li>
+            <li>
+              <a href="#" class="hover:underline">IEM Management Campus</a>
+            </li>
+            <li><a href="#" class="hover:underline">IEM Ashram Campus</a></li>
+            <li><a href="#" class="hover:underline">IEM Public School</a></li>
+          </ul>
+        </div>
+
+        <!-- Statutory Committees -->
+        <div>
+          <h2 class="font-bold text-lg mb-4">
+            Statutory Committees of College
+          </h2>
+          <ul class="space-y-2">
+            <li>
+              <a href="#" class="hover:underline"
+                >Grievance Redressal Committee Member List</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:underline"
+                >MOM of the Student grievance cell</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:underline"
+                >Anti Ragging Committee Member List</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:underline"
+                >MOM of Anti Ragging Committee</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:underline"
+                >Internal Complaint Committee</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- News and Media -->
+        <div>
+          <h2 class="font-bold text-lg mb-4">News and Media</h2>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:underline">IEM Blog</a></li>
+            <li><a href="#" class="hover:underline">Events</a></li>
+            <li><a href="#" class="hover:underline">Media Coverage</a></li>
+            <li><a href="#" class="hover:underline">News Bulletin</a></li>
+          </ul>
+        </div>
+
+        <!-- Important Links -->
+        <div>
+          <h2 class="font-bold text-lg mb-4">Important Links</h2>
+          <ul class="space-y-2">
+            <li>
+              <a href="#" class="hover:underline">IEM Kolkata Service Rules</a>
+            </li>
+            <li><a href="#" class="hover:underline">NIRF</a></li>
+            <li><a href="#" class="hover:underline">NAAC SSR</a></li>
+            <li>
+              <a href="#" class="hover:underline"
+                >Human Resource Development Centre</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:underline"
+                >Student Satisfaction Survey for A.Y. 2019-20</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:underline"
+                >Student Satisfaction Survey for A.Y. 2020-21</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:underline"
+                >Student Survey Report 2021-2022</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:underline"
+                >Student Satisfaction Survey 2022-2023</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:underline"
+                >Audit Statement Report 2019-2020</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social Links -->
+        <div>
+          <h2 class="font-bold text-lg mb-4">Social Links</h2>
+          <div class="flex flex-wrap gap-4">
+            <a
+              href="#"
+              class="w-12 h-12 flex items-center justify-center bg-white text-[#3b5998] rounded-full hover:bg-gray-200"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="#"
+              class="w-12 h-12 flex items-center justify-center bg-white text-[#3b5998] rounded-full hover:bg-gray-200"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a
+              href="#"
+              class="w-12 h-12 flex items-center justify-center bg-white text-[#3b5998] rounded-full hover:bg-gray-200"
+            >
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a
+              href="#"
+              class="w-12 h-12 flex items-center justify-center bg-white text-[#3b5998] rounded-full hover:bg-gray-200"
+            >
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a
+              href="#"
+              class="w-12 h-12 flex items-center justify-center bg-white text-[#3b5998] rounded-full hover:bg-gray-200"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="#"
+              class="w-12 h-12 flex items-center justify-center bg-white text-[#3b5998] rounded-full hover:bg-gray-200"
+            >
+              <i class="fab fa-google-plus-g"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/30">
+        <div
+          class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between text-sm"
+        >
+          <div>© 2025 IEM-UEM Group. All Rights Reserved.</div>
+          <div class="mt-2 md:mt-0 flex items-center space-x-4">
+            <a href="#" class="hover:underline">Terms of Use</a>
+            <a href="#" class="hover:underline">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Font Awesome for icons -->
+    <script
+      src="https://kit.fontawesome.com/your-kit-code.js"
+      crossorigin="anonymous"
+    ></script>
+    <!-- JS file -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>

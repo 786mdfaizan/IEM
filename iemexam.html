@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IEMJEE 2025</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="./images/iemexam/imgi_5_IEM_Logo.png"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom styles to match the dark blue background color exactly */
+      .iem-footer-bg {
+        background-color: #030a21; /* Very dark navy/indigo color from the image */
+      }
+      /* Custom style for the contact info icons - using a placeholder for simplicity */
+      .icon-placeholder {
+        /* You would replace this with actual SVG or font icons (e.g., Font Awesome) */
+        width: 20px;
+        height: 20px;
+        margin-right: 12px;
+        display: inline-block;
+        vertical-align: middle;
+      }
+      /* Custom style for the 'Apply Now' button */
+      .apply-now-btn {
+        background-color: #4b6cb7; /* A shade of blue for the button */
+        transition: background-color 0.3s;
+      }
+      .apply-now-btn:hover {
+        background-color: #3f5e9e;
+      }
+      /* Custom styles to match the subtle shadow and border color */
+      .faq-container-bg {
+        background-color: #f7f9fd; /* Matches the light container background */
+      }
+      .faq-item {
+        box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+        /* Add transition for smooth opening/closing animation */
+        transition: all 0.3s ease-in-out;
+      }
+      .active-border {
+        border-color: #3b82f6; /* Tailwind blue-500 */
+      }
+      /* Style for the answer content, initially hidden */
+      .faq-content {
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.4s ease-out, opacity 0.3s ease-in-out;
+      }
+      /* Style for the answer content when open */
+      .faq-content.active {
+        max-height: 1000px; /* Large enough value to show all content */
+        opacity: 1;
+      }
+      /* Custom colors to match the image precisely */
+      .top-bar-bg {
+        background-color: #274b7c; /* Dark blue/indigo for the top bar */
+      }
+      .main-nav-bg {
+        background-color: #ffffff; /* White background for the main nav */
+      }
+      .prospectus-btn {
+        background-color: #3b6399; /* Blue button color */
+        transition: background-color 0.3s;
+      }
+      .prospectus-btn:hover {
+        background-color: #31527f;
+      }
+      /* Custom style for the main navigation links to match the font weight and color */
+      .nav-link {
+        color: #1f2937; /* Dark gray text */
+        font-weight: 500; /* Medium font weight */
+        transition: color 0.2s;
+      }
+      .nav-link:hover {
+        color: #3b82f6; /* Hover color */
+      }
+      /* Ensure the entire header is fixed for a complete implementation */
+      .iem-header {
+        position: sticky; /* Or 'fixed' if it should stay even on scroll */
+        top: 0;
+        z-index: 50;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header class="iem-header">
+      <div class="top-bar-bg text-white">
+        <div
+          class="container mx-auto px-4 sm:px-6 lg:px-8 h-10 flex justify-between items-center"
+        >
+          <p class="text-sm font-medium tracking-wider uppercase">
+            INSTITUTE OF ENGINEERING & MANAGEMENT
+          </p>
+
+          <div class="flex space-x-3">
+            <a
+              href="#"
+              class="text-white hover:text-gray-300 transition duration-200"
+              aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="#"
+              class="text-white hover:text-gray-300 transition duration-200"
+              aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              href="#"
+              class="text-white hover:text-gray-300 transition duration-200"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              href="#"
+              class="text-white hover:text-gray-300 transition duration-200"
+              aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <nav class="main-nav-bg shadow-md">
+        <div
+          class="container mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center"
+        >
+          <div class="flex items-center space-x-4">
+            <a href="/" class="flex items-start">
+              <div class="flex flex-col items-center">
+                <img
+                  src="./images/iemexam/imgi_5_IEM_Logo.png"
+                  alt="IEM Logo"
+                  class="h-10 w-auto"
+                />
+                
+                
+              </div>
+            </a>
+          </div>
+
+          <div class="hidden lg:flex items-center space-x-8">
+            <a href="#" class="nav-link text-sm flex items-center space-x-1">
+              <i class="fas fa-home text-blue-500"></i>
+              <span>IEMJEE 2025</span>
+            </a>
+            <a href="#" class="nav-link text-sm">ABOUT IEMJEE</a>
+            <a href="#" class="nav-link text-sm">PROCESS</a>
+            <a href="#" class="nav-link text-sm">PROGRAMS</a>
+            <a href="#" class="nav-link text-sm">FAQ</a>
+            <a href="#" class="nav-link text-sm">CONTACT</a>
+
+            <a
+              href="#"
+              class="prospectus-btn text-white text-sm font-medium px-6 py-3 rounded shadow-lg"
+            >
+              PROSPECTUS
+            </a>
+          </div>
+
+          <button
+            class="lg:hidden text-gray-800 focus:outline-none"
+            aria-label="Toggle navigation"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16m-7 6h7"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- FAQ Section -->
+    <div class="max-w-4xl mx-auto">
+      <h1
+        class="text-3xl md:text-4xl font-light text-center text-gray-800 mb-8"
+      >
+        FAQ ABOUT IEMJEE & IEMCET
+      </h1>
+
+      <div class="space-y-4" id="faq-accordion">
+        <div
+          class="faq-item bg-white rounded-lg overflow-hidden border border-blue-500"
+          data-state="open"
+        >
+          <div
+            class="faq-header flex justify-between items-center p-4 md:p-5 bg-white cursor-pointer hover:bg-gray-50"
+          >
+            <h2 class="text-xl font-normal text-gray-800">General Questions</h2>
+            <svg
+              class="faq-icon w-6 h-6 text-gray-600 transition-transform duration-300 transform rotate-0"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M20 12H4"
+              ></path>
+            </svg>
+          </div>
+
+          <div
+            class="faq-content active p-4 pt-0 md:p-5 md:pt-0 border-t active-border"
+          >
+            <div class="space-y-6">
+              <div class="pt-4">
+                <p class="font-semibold text-base text-gray-800">
+                  Q. What is IEMJEE/IEMCET?
+                </p>
+                <p class="text-sm text-gray-700 mt-1">
+                  <span class="font-bold mr-1">A.</span> IEMJEE and IEMCET are
+                  entrance examinations conducted by the IEM-UEM Group for
+                  admission into various courses offered by the institutions.
+                </p>
+              </div>
+              <div>
+                <p class="font-semibold text-base text-gray-800">
+                  Q. Who can appear for IEMJEE/IEMCET?
+                </p>
+                <p class="text-sm text-gray-700 mt-1">
+                  <span class="font-bold mr-1">A.</span> Students aspiring to
+                  pursue
+                  <span class="font-semibold">B.Tech or B.Tech (Lateral)</span>
+                  can appear for the
+                  <span class="font-semibold">IEMJEE</span> examination. For
+                  other courses such as
+                  <span class="font-semibold"
+                    >BBA, BCA, BHM, BBA-LLB, MCA, M.Tech</span
+                  >
+                  etc., students are eligible to appear for the
+                  <span class="font-semibold">IEMCET</span> examination.
+                </p>
+              </div>
+              <div>
+                <p class="font-semibold text-base text-gray-800">
+                  Q. Is this entrance exam valid for both IEM and UEM campuses?
+                </p>
+                <p class="text-sm text-gray-700 mt-1">
+                  <span class="font-bold mr-1">A.</span> Yes, this entrance
+                  examination is valid for both
+                  <span class="font-semibold">IEM</span> and
+                  <span class="font-semibold">UEM</span> campuses.
+                </p>
+              </div>
+              <div class="pb-4">
+                <p class="font-semibold text-base text-gray-800">
+                  Q. What courses are offered through this entrance exam?
+                </p>
+                <p class="text-sm text-gray-700 mt-1">
+                  <span class="font-bold mr-1">A.</span> IEMJEE is conducted for
+                  admission to
+                  <span class="font-semibold">B.Tech & B.Tech (Lateral)</span>
+                  courses.<br />
+                  IEMCET is conducted for courses such as
+                  <span class="font-semibold"
+                    >BBA, BCA, BHM, BBA-LLB, BPT, M.Tech, MBA (For UEM Jaipur)
+                    and MCA.</span
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="faq-item bg-white rounded-lg overflow-hidden border border-gray-200"
+          data-state="closed"
+        >
+          <div
+            class="faq-header flex justify-between items-center p-4 md:p-5 cursor-pointer hover:bg-gray-50"
+          >
+            <h2 class="text-xl font-normal text-gray-800">
+              Application Process
+            </h2>
+            <svg
+              class="faq-icon w-6 h-6 text-gray-600 transition-transform duration-300 transform rotate-180"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 4v16m8-8H4"
+              ></path>
+            </svg>
+          </div>
+          <div
+            class="faq-content p-4 pt-0 md:p-5 md:pt-0 border-t border-gray-200"
+          >
+            <p class="text-sm text-gray-700 pt-4 pb-4">
+              The application process involves four main steps: Online
+              Registration, Filling the Application Form, Payment of Fees, and
+              Scheduling the Entrance Exam (IEMJEE/IEMCET). Detailed
+              instructions are available on the admissions portal.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const accordion = document.getElementById("faq-accordion");
+
+        accordion.addEventListener("click", (event) => {
+          const header = event.target.closest(".faq-header");
+          if (!header) return; // Not a header click
+
+          const item = header.closest(".faq-item");
+          const content = item.querySelector(".faq-content");
+          const icon = item.querySelector(".faq-icon");
+
+          // Toggle the state
+          const isOpen = content.classList.contains("active");
+
+          // Close all other open items (Optional: for exclusive open/close)
+          document
+            .querySelectorAll('.faq-item[data-state="open"]')
+            .forEach((openItem) => {
+              if (openItem !== item) {
+                const openContent = openItem.querySelector(".faq-content");
+                const openIcon = openItem.querySelector(".faq-icon");
+
+                openContent.classList.remove("active");
+                openItem.classList.remove("border-blue-500");
+                openItem.classList.add("border-gray-200");
+
+                // Reset icon to plus (+) (rotate 180 degrees)
+                openIcon.style.transform = "rotate(180deg)";
+
+                openItem.setAttribute("data-state", "closed");
+              }
+            });
+
+          // Toggle the clicked item
+          if (isOpen) {
+            // Close item
+            content.classList.remove("active");
+            item.classList.remove("border-blue-500");
+            item.classList.add("border-gray-200");
+            icon.style.transform = "rotate(180deg)"; // Rotate to plus (+)
+            item.setAttribute("data-state", "closed");
+          } else {
+            // Open item
+            content.classList.add("active");
+            item.classList.add("border-blue-500");
+            item.classList.remove("border-gray-200");
+            icon.style.transform = "rotate(0deg)"; // Rotate to minus (-)
+            item.setAttribute("data-state", "open");
+          }
+        });
+
+        // Initial setup for icons (if you want the icons to accurately reflect the initial state)
+        document.querySelectorAll(".faq-item").forEach((item) => {
+          const content = item.querySelector(".faq-content");
+          const icon = item.querySelector(".faq-icon");
+          if (content.classList.contains("active")) {
+            icon.style.transform = "rotate(0deg)"; // Minus icon
+          } else {
+            icon.style.transform = "rotate(180deg)"; // Plus icon
+          }
+        });
+      });
+    </script>
+
+    <!-- Footer CSS -->
+
+    <footer class="iem-footer-bg text-white py-12 px-4 md:px-8 lg:px-16">
+      <div class="container mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="col-span-1">
+            <div class="mb-4">
+              <img
+                src="./images/iemexam/imgi_9_logo_white_iem.png"
+                alt="IEM Logo"
+                class="h-20"
+              />
+              <p class="text-xs text-gray-400 mt-1">
+                INSTITUTE OF ENGINEERING & MANAGEMENT
+              </p>
+            </div>
+
+            <h3 class="text-lg font-semibold mb-6 uppercase tracking-wider">
+              INSTITUTE OF ENGINEERING & MANAGEMENT
+            </h3>
+
+            <div class="space-y-4 text-sm text-gray-300">
+              <div class="flex items-start">
+                <span
+                  class="icon-placeholder mt-0.5"
+                  style="background-color: #fff; border-radius: 50%"
+                ></span>
+                <p>+91 8010700500</p>
+              </div>
+              <div class="flex items-start">
+                <span
+                  class="icon-placeholder mt-0.5"
+                  style="background-color: #fff; border-radius: 50%"
+                ></span>
+                <p>033 2357 2995</p>
+              </div>
+              <div class="flex items-start">
+                <span
+                  class="icon-placeholder mt-0.5"
+                  style="background-color: #fff; border-radius: 50%"
+                ></span>
+                <a href="mailto:admissions@iem.edu.in" class="hover:underline"
+                  >admissions@iem.edu.in</a
+                >
+              </div>
+              <div class="flex items-start">
+                <span
+                  class="icon-placeholder mt-0.5"
+                  style="background-color: #fff; border-radius: 50%"
+                ></span>
+                <p>
+                  IEM Ashram Building, GN-34/2, Salt Lake Electronics Complex,
+                  Sector V, Bidhannagar, Kolkata, West Bengal 700091
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-1 md:ml-8">
+            <h3 class="text-lg font-semibold mb-5 uppercase tracking-wider">
+              QUICK LINK
+            </h3>
+            <ul class="space-y-3 text-sm text-gray-300">
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >IEM JEE 2025</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >IEMCET 2025</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >About IEMJEE</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >Process</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >Programs</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >FAQ</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-span-1">
+            <h3 class="text-lg font-semibold mb-5 uppercase tracking-wider">
+              IMPORTANT LINKS
+            </h3>
+            <ul class="space-y-3 text-sm text-gray-300">
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >IEM, Gurukul Campus</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >IEM Management Campus</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >IEM Ashram Campus</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >IEM, New Town</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >IEM, Jaipur</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >IEM Public School</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-span-1">
+            <h3 class="text-lg font-semibold mb-5 uppercase tracking-wider">
+              NEWS AND MEDIA
+            </h3>
+            <ul class="space-y-3 text-sm text-gray-300 mb-6">
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >IEM Blog</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >IEM Events</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >Media Coverage</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-gray-100 transition duration-150"
+                  >News Bulletin</a
+                >
+              </li>
+            </ul>
+
+            <div class="flex space-x-3 mb-6">
+              <a href="#" class="w-8 h-8" aria-label="Facebook"
+                ><img src="./images/iemexam/imgi_1_facebook.png" alt=""
+              /></a>
+              <a href="#" class="w-8 h-8" aria-label="Instagram"
+                ><img src="./images/iemexam/imgi_2_instagram.png" alt=""
+              /></a>
+              <a href="#" class="w-8 h-8" aria-label="LinkedIn"
+                ><img src="./images/iemexam/imgi_3_linkedin.png" alt=""
+              /></a>
+              <a href="#" class="w-8 h-8" aria-label="YouTube"
+                ><img src="./images/iemexam/imgi_4_youtube.png" alt=""
+              /></a>
+            </div>
+
+            <a
+              href="#"
+              class="apply-now-btn text-white text-center font-medium px-6 py-3 rounded-md shadow-lg inline-block w-full md:w-auto"
+            >
+              Apply Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
